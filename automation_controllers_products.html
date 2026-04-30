@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Automation &amp; Controllers | PRIME AGRISOL</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800;900&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary-fixed": "#a3f69c",
+                      "tertiary-fixed": "#ffd9e2",
+                      "on-surface": "#071e27",
+                      "inverse-primary": "#88d982",
+                      "on-error-container": "#93000a",
+                      "on-primary": "#ffffff",
+                      "tertiary-container": "#b14b6f",
+                      "tertiary": "#923357",
+                      "inverse-surface": "#1e333c",
+                      "primary": "#0d631b",
+                      "on-secondary-fixed-variant": "#004a78",
+                      "surface-bright": "#f3faff",
+                      "on-background": "#071e27",
+                      "secondary": "#00629e",
+                      "surface-dim": "#c7dde9",
+                      "on-secondary-fixed": "#001d34",
+                      "secondary-fixed": "#cfe5ff",
+                      "outline": "#707a6c",
+                      "on-primary-fixed": "#002204",
+                      "on-primary-fixed-variant": "#005312",
+                      "surface-tint": "#1b6d24",
+                      "inverse-on-surface": "#dff4ff",
+                      "tertiary-fixed-dim": "#ffb1c7",
+                      "on-tertiary": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "secondary-container": "#62b4fe",
+                      "on-primary-container": "#cbffc2",
+                      "primary-fixed-dim": "#88d982",
+                      "error": "#ba1a1a",
+                      "background": "#f3faff",
+                      "surface-container-high": "#d5ecf8",
+                      "surface-container": "#dbf1fe",
+                      "surface": "#f3faff",
+                      "on-error": "#ffffff",
+                      "on-secondary-container": "#004470",
+                      "on-tertiary-container": "#ffedf0",
+                      "surface-variant": "#cfe6f2",
+                      "on-secondary": "#ffffff",
+                      "surface-container-lowest": "#ffffff",
+                      "on-surface-variant": "#40493d",
+                      "on-tertiary-fixed": "#3f001c",
+                      "surface-container-low": "#e6f6ff",
+                      "surface-container-highest": "#cfe6f2",
+                      "secondary-fixed-dim": "#99cbff",
+                      "on-tertiary-fixed-variant": "#7f2448",
+                      "primary-container": "#2e7d32",
+                      "outline-variant": "#bfcaba"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "margin-desktop": "48px",
+                      "container-max": "1280px",
+                      "unit": "8px",
+                      "margin-mobile": "16px",
+                      "section-padding": "80px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "subheading": ["Work Sans"],
+                      "body-lg": ["Inter"],
+                      "label-caps": ["Inter"],
+                      "h2": ["Work Sans"],
+                      "h1": ["Work Sans"],
+                      "body-md": ["Inter"]
+              },
+              "fontSize": {
+                      "subheading": ["18px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                      "h2": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .card-animate {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-animate:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .hero-overlay {
+            background: linear-gradient(0deg, rgba(7, 30, 39, 0.7) 0%, rgba(7, 30, 39, 0.4) 100%);
+        }
+        .fade-in {
+            animation: fadeIn 1s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- Navigation -->
+<header class="bg-white/95 backdrop-blur-md sticky top-0 z-50 border-b border-slate-100 shadow-sm shadow-green-900/5">
+<div class="max-w-7xl mx-auto flex items-center justify-between px-8 py-4">
+<div class="flex items-center gap-3">
+<img class="h-10 w-auto flex-shrink-0" src="assets/image.png" alt="Prime Agrisol Logo">
+<span class="text-2xl font-bold text-green-800 tracking-tight font-h2">Prime Agrisol</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md" href="home.html">Home</a>
+<a class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md" href="about_us.html">About Us</a>
+<div class="relative group">
+<a href="services.html" class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md flex items-center gap-1">
+  Services 
+  <span class="material-symbols-outlined text-sm">expand_more</span>
+</a>
+<!-- Dropdown Services -->
+<div class="absolute top-full left-0 w-64 bg-white shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 border border-slate-100 z-50">
+<div class="p-2 flex flex-col">
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="irrigation_services.html">Irrigation Design &amp; Installation</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="landscape_services.html">Landscape Design &amp; Installation</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="solar_services.html">Smart Solar Solutions</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="design_consultancy_services.html">Design Consultancy</a>
+</div>
+</div>
+</div>
+<div class="relative group">
+<a href="products.html" class="text-green-700 font-semibold border-b-2 border-green-700 pb-1 font-body-md flex items-center gap-1">
+  Products 
+  <span class="material-symbols-outlined text-sm">expand_more</span>
+</a>
+<!-- Dropdown Products -->
+<div class="absolute top-full left-0 w-64 bg-white shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 border border-slate-100 z-50">
+<div class="p-2 flex flex-col">
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="irrigation_kits_products.html">Irrigation Kits</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="drip_accessories_products.html">Drip Irrigation Accessories</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="sprinkler_lawn_products.html">Sprinkler &amp; Lawn Irrigation</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="filtration_fertigation_products.html">Filteration &amp; Fertigation</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="valves_monitoring_products.html">Valves &amp; Monitoring</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="automation_controllers_products.html">Automation &amp; Controllers</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="landscape_products.html">Landscape &amp; Garden Products</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="pumps_products.html">Pumps</a>
+</div>
+</div>
+</div>
+<a class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md" href="blog.html">Blog</a>
+<a class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md" href="faqs.html">FAQ</a>
+</nav>
+<div class="flex items-center gap-6">
+<a class="bg-primary text-white px-6 py-2 rounded-full font-bold transition-all hover:bg-primary-container hidden md:block" href="contact_us.html">Contact</a>
+<button class="p-2 md:hidden" onclick="document.getElementById('nav-drawer').classList.toggle('translate-x-full')">
+<span class="material-symbols-outlined text-slate-800">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Mobile Drawer -->
+<div class="fixed inset-0 z-[60] bg-white translate-x-full transition-transform duration-300 md:hidden overflow-y-auto" id="nav-drawer">
+<div class="p-8">
+<div class="flex justify-between items-center mb-10">
+<span class="text-2xl font-bold text-green-800 font-h2">Menu</span>
+<button onclick="document.getElementById('nav-drawer').classList.add('translate-x-full')">
+<span class="material-symbols-outlined text-slate-800">close</span>
+</button>
+</div>
+<nav class="flex flex-col gap-6 text-lg font-medium">
+<a class="text-slate-600" href="home.html">Home</a>
+<a class="text-slate-600" href="about_us.html">About Us</a>
+<a class="text-slate-600" href="services.html">Services</a>
+<a class="text-green-700" href="products.html">Products</a>
+<a class="text-slate-600" href="blog.html">Blog</a>
+<a class="text-slate-600" href="contact_us.html">Contact</a>
+</nav>
+</div>
+</div>
+<!-- Hero Section -->
+<section class="relative pt-32 pb-24 md:pt-48 md:pb-40 overflow-hidden bg-slate-900">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-40" data-alt="A professional close-up shot of a modern, high-tech irrigation controller installed on a mounting rack within a greenhouse environment. The electronic display glows with data visualizations against a background of lush green crops and precision plumbing. Soft morning sunlight filters through the glass structure, highlighting the clean engineering lines and industrial reliability of the system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8CrtRa9X6fAqFr8hoIhMyZZKwmFg-zooT6mn-L-jn096Anur6_MCI82x02wC7Fv0cBIY1SUQU3qEKU8I7D_R5-9TDFwPSyIa310spEkwlA9xl3V6Goy2_YYg3ZnX5wS7s-JzO8I-Wfrs8R9vNm0mF0shOL6ZOWoFxFwQLiAfzC_DUhpEs-77R7i8_G9SPSSF8HesZczipmglLSexQuPHljTLAxb8Rd0N57Soo6OW-vDgeHmhJdaEHykSrwoza0v4d8bBuQFlZHqPz"/>
+<div class="absolute inset-0 bg-gradient-to-b from-slate-900/60 to-slate-900/90"></div>
+</div>
+<div class="relative z-10 max-w-[1280px] mx-auto px-6 text-center">
+<span class="inline-block px-4 py-1 rounded-full bg-green-700/20 text-green-400 text-label-caps font-label-caps mb-6 border border-green-700/30">PRECISION CONTROLS</span>
+<h1 class="text-h1 font-h1 text-white mb-6 uppercase tracking-tight">Automation &amp; Controllers</h1>
+<p class="text-subheading font-subheading text-green-400 max-w-2xl mx-auto uppercase">Smart Control • Water Saving • Easy Automation</p>
+</div>
+</section>
+<!-- Intro Paragraph -->
+<section class="py-20 bg-white">
+<div class="max-w-[800px] mx-auto px-6 text-center">
+<p class="text-body-lg font-body-lg text-slate-600 leading-relaxed">
+                Our automation and controller products help simplify irrigation scheduling, improve water efficiency, and support reliable system automation. From tap timers and irrigation controllers to solenoid valves and electrical components, we offer practical automation solutions for gardens, landscapes, and agricultural irrigation systems.
+            </p>
+</div>
+</section>
+<!-- Product Grid -->
+<section class="pb-32 bg-white">
+<div class="max-w-[1280px] mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="flex flex-col bg-white border border-slate-100 rounded-lg overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+<div class="aspect-[16/9] overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A macro photo of a sophisticated digital irrigation controller with a backlit LCD screen showing a programmed watering schedule. The controller is wall-mounted in a clean, organized utility room with neatly labeled conduit and wiring. The lighting is crisp and professional, emphasizing the high-fidelity engineering and the technological sophistication of the device's interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAobLOOAazeqQ_PZ5Y30UVXmCq89LVaKf_ifsIzecGUkaQas43_wpmHgPn5lbZM_xNQNC3YcMM7LJeMRTu6ajx-PngPQ6eQyyTgGzXMarhdT6OOQ0DtIm_P9rwLHI4ilDSSTq-g-tLucoMwRfnfywV1C_0C-G8s22CDv3VyF0XVD2cFAvGPJxV0sgkJ2K7c6InqW2nkj5S2aRSduoNLF9POhld9rYL4UVfkKTuKsJV9XfL47j7hcmIr0V0RXsBKt94kAogEqWMq12S1"/>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<span class="text-tertiary font-label-caps text-label-caps uppercase mb-2">Systems Management</span>
+<h2 class="text-h2 font-h2 text-slate-900 mb-4">Tap Timers &amp; Irrigation Controllers</h2>
+<p class="text-body-md font-body-md text-slate-600 mb-6">Automatic irrigation controllers for scheduled watering and system management.</p>
+<div class="mt-auto space-y-4 pt-6 border-t border-slate-100">
+<div>
+<p class="text-label-caps font-label-caps text-slate-400 uppercase">Use</p>
+<p class="text-body-md font-body-md text-slate-800">Home gardens, landscapes, irrigation zones</p>
+</div>
+<div>
+<p class="text-label-caps font-label-caps text-slate-400 uppercase">Applications</p>
+<p class="text-body-md font-body-md text-slate-800">Mainline and submain control wiring</p>
+</div>
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="px-3 py-1 bg-slate-50 text-slate-600 text-xs font-semibold rounded-full border border-slate-200">Automatic scheduling</span>
+<span class="px-3 py-1 bg-slate-50 text-slate-600 text-xs font-semibold rounded-full border border-slate-200">Water-saving</span>
+<span class="px-3 py-1 bg-slate-50 text-slate-600 text-xs font-semibold rounded-full border border-slate-200">Reliable automation</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="flex flex-col bg-white border border-slate-100 rounded-lg overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+<div class="aspect-[16/9] overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A professional engineering detail shot of a heavy-duty industrial solenoid valve installed within an irrigation valve box. The matte black construction of the valve contrasts with the polished metallic fittings and the brightly colored signal wires. Water droplets on the surface suggest recent operation, and the composition focuses on the rugged, durable build quality required for field use." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAbzplSynFau8pd9uQCH4zN8yoPEb7iy82iC9m7hcqnOms7KDLlUmKIVRG-DCLjZUntsYVS9wQm-LqvcoQnlsOOd8FUB5XyA-_hY8qk5qPXKARcSkRYtW6-JFUMQmuLj0giEz4rplQw5tvZthO_StF8OZ6cVtASeeK4EEqLv2eURJoMfAY2aF1OmQF0lPWRyl59Dez3H3DEQN1XqzlNdAKGSzAWb8k9eUS3-hS38Awec_P7JyeLjM3zjeij9Y-72s0WgR6hh4SVHWx"/>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<span class="text-tertiary font-label-caps text-label-caps uppercase mb-2">Zone Control</span>
+<h2 class="text-h2 font-h2 text-slate-900 mb-4">Solenoid Valves</h2>
+<p class="text-body-md font-body-md text-slate-600 mb-6">Automatic valves for zone-based irrigation control.</p>
+<div class="mt-auto space-y-4 pt-6 border-t border-slate-100">
+<div class="grid grid-cols-2 gap-4">
+<div>
+<p class="text-label-caps font-label-caps text-slate-400 uppercase">Voltage</p>
+<p class="text-body-md font-body-md text-slate-800">24V AC</p>
+</div>
+<div>
+<p class="text-label-caps font-label-caps text-slate-400 uppercase">Sizes</p>
+<p class="text-body-md font-body-md text-slate-800">1.5" – 2"</p>
+</div>
+</div><div><p class="text-label-caps font-label-caps text-slate-400 uppercase">Best For</p><p class="text-body-md font-body-md text-slate-800">Mainline and submain control wiring</p></div>
+<div>
+<p class="text-label-caps font-label-caps text-slate-400 uppercase">Use</p>
+<p class="text-body-md font-body-md text-slate-800">Automatic control of irrigation zones</p>
+</div>
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="px-3 py-1 bg-slate-50 text-slate-600 text-xs font-semibold rounded-full border border-slate-200">Automatic zone control</span>
+<span class="px-3 py-1 bg-slate-50 text-slate-600 text-xs font-semibold rounded-full border border-slate-200">Durable</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="flex flex-col bg-white border border-slate-100 rounded-lg overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+<div class="aspect-[16/9] overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Close-up studio shot of professional outdoor-grade electrical control wire reels used in irrigation automation. The multicolored insulation of the individual conductors is sharp and vibrant, emerging from a thick, protective black outer jacket. The image emphasizes the quality of the materials and the precision manufacturing, set against a neutral, high-key background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2RfQer4rOdSjmxhpemmiSNdLT29WaSAoVdq15f0l4BzaoSLjyy2liDm1728J0_Tikpo2TWT5GQs3UvmHNdU95YGKi6OgsHvCeyLUfxyelcmAm2_4h8MxmseTw1v38NkuwMQKTOP1KlDG8QoBreRZu9tzqg_uNQ7VGbCC12yv9NT6lC-lkSob6897vrj7QcyH5RbUaVmfJA5dXLt7_4I3rFHPO6ELiE6Nqwnu82fPc-ATYDD1ymF7zR5sC-aPAQuMWbjtNVZOdDefQ"/>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<span class="text-tertiary font-label-caps text-label-caps uppercase mb-2">Connectivity</span>
+<h2 class="text-h2 font-h2 text-slate-900 mb-4">Electric Wire</h2>
+<p class="text-body-md font-body-md text-slate-600 mb-6">Control wire for connecting irrigation controllers and field valves.</p>
+<div class="mt-auto space-y-4 pt-6 border-t border-slate-100">
+<div>
+<p class="text-label-caps font-label-caps text-slate-400 uppercase">Use</p>
+<p class="text-body-md font-body-md text-slate-800">Electrical connection for irrigation automation systems</p>
+</div>
+<div>
+<p class="text-label-caps font-label-caps text-slate-400 uppercase">Best For</p>
+<p class="text-body-md font-body-md text-slate-800">Mainline and submain control wiring</p>
+</div>
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="px-3 py-1 bg-slate-50 text-slate-600 text-xs font-semibold rounded-full border border-slate-200">Reliable signal</span>
+<span class="px-3 py-1 bg-slate-50 text-slate-600 text-xs font-semibold rounded-full border border-slate-200">Outdoor-grade</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Buy Section -->
+<section class="py-32 bg-slate-50 border-t border-slate-100">
+<div class="max-w-[1280px] mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-h2 font-h2 text-slate-900 uppercase">Why Buy From Prime Agrisol</h2>
+<div class="w-20 h-1 bg-green-700 mx-auto mt-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-y-12 gap-x-8">
+<div class="flex flex-col items-center text-center p-6">
+<span class="material-symbols-outlined text-4xl text-green-700 mb-4">settings_suggest</span>
+<h3 class="text-subheading font-subheading text-slate-900 mb-2">Practical Automation Solutions</h3>
+<p class="text-body-md font-body-md text-slate-500">Streamlined systems designed for real-world functionality and ease of use.</p>
+</div>
+<div class="flex flex-col items-center text-center p-6">
+<span class="material-symbols-outlined text-4xl text-green-700 mb-4">opacity</span>
+<h3 class="text-subheading font-subheading text-slate-900 mb-2">Water-Saving Irrigation Control</h3>
+<p class="text-body-md font-body-md text-slate-500">Advanced programming to maximize water efficiency and reduce waste.</p>
+</div>
+<div class="flex flex-col items-center text-center p-6">
+<span class="material-symbols-outlined text-4xl text-green-700 mb-4">verified</span>
+<h3 class="text-subheading font-subheading text-slate-900 mb-2">Durable Product Range</h3>
+<p class="text-body-md font-body-md text-slate-500">Built with high-quality materials to withstand harsh outdoor conditions.</p>
+</div>
+<div class="flex flex-col items-center text-center p-6">
+<span class="material-symbols-outlined text-4xl text-green-700 mb-4">agriculture</span>
+<h3 class="text-subheading font-subheading text-slate-900 mb-2">Residential to Agricultural</h3>
+<p class="text-body-md font-body-md text-slate-500">Scalable solutions suitable for home gardens to large commercial farms.</p>
+</div>
+<div class="flex flex-col items-center text-center p-6">
+<span class="material-symbols-outlined text-4xl text-green-700 mb-4">build</span>
+<h3 class="text-subheading font-subheading text-slate-900 mb-2">Easy Installation Options</h3>
+<p class="text-body-md font-body-md text-slate-500">Designed for straightforward setup with clear instructions and support.</p>
+</div>
+<div class="flex flex-col items-center text-center p-6">
+<span class="material-symbols-outlined text-4xl text-green-700 mb-4">support_agent</span>
+<h3 class="text-subheading font-subheading text-slate-900 mb-2">Technical Support Available</h3>
+<p class="text-body-md font-body-md text-slate-500">Our team of specialists is ready to assist with any technical inquiries.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="relative py-24 bg-green-900 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-green-900/90"></div>
+</div>
+<div class="relative z-10 max-w-[1280px] mx-auto px-6 text-center">
+<h2 class="text-h1 font-h1 text-white mb-8 uppercase">Ready to Automate Your Irrigation?</h2>
+<p class="text-body-lg font-body-lg text-green-100 max-w-2xl mx-auto mb-10">
+                Contact our engineering specialists today for a customized automation plan that fits your specific needs and budget.
+            </p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<button class="px-8 py-4 bg-white text-green-900 font-bold rounded-lg hover:bg-green-50 transition-colors uppercase tracking-wider">Contact Specialist</button>
+<button class="px-8 py-4 border-2 border-white text-white font-bold rounded-lg hover:bg-white/10 transition-colors uppercase tracking-wider">View All Products</button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-slate-50 border-t border-slate-200">
+<div class="max-w-7xl mx-auto px-8 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="col-span-1 md:col-span-1">
+<span class="text-xl font-bold text-green-800 mb-4 block font-h2">Prime Agrisol</span>
+<p class="text-slate-500 text-sm leading-relaxed font-body-md">
+                Leading Pakistan's transition to precision irrigation through advanced engineering and sustainable resource management.
+            </p>
+<div class="flex gap-4 mt-6">
+<span class="material-symbols-outlined text-green-700 cursor-pointer" data-icon="facebook">social_leaderboard</span>
+<span class="material-symbols-outlined text-green-700 cursor-pointer" data-icon="language">language</span>
+<span class="material-symbols-outlined text-green-700 cursor-pointer" data-icon="share">share</span>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-on-surface mb-6 font-subheading">Navigation</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="#">Home</a></li>
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="#">About Us</a></li>
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="#">Services</a></li>
+<li><a class="text-green-700 underline font-body-md" href="#">Products</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-on-surface mb-6 font-subheading">Kits</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="#">Drip Systems</a></li>
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="#">Mist Nozzles</a></li>
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="#">Rain Guns</a></li>
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="#">Controllers</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-on-surface mb-6 font-subheading">Contact Info</h4>
+<ul class="space-y-4">
+<li class="flex items-start gap-3 text-slate-500 font-body-md">
+<span class="material-symbols-outlined text-green-700" data-icon="location_on">location_on</span>
+<span>Plot 45-C, Phase II Ext, DHA, Karachi, Pakistan</span>
+</li>
+<li class="flex items-center gap-3 text-slate-500 font-body-md">
+<span class="material-symbols-outlined text-green-700" data-icon="call">call</span>
+<span>+92 21 3500 0000</span>
+</li>
+<li class="flex items-center gap-3 text-slate-500 font-body-md">
+<span class="material-symbols-outlined text-green-700" data-icon="mail">mail</span>
+<span>info@primeagrisol.com</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 py-6 border-t border-slate-200">
+<div class="flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-slate-500 text-sm font-body-md">© 2024 Prime Agrisol. Precision Irrigation &amp; Resource Management.</p>
+<div class="flex gap-6 text-sm text-slate-400">
+<a class="hover:text-green-700 transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-green-700 transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+    // Simple intersection observer for animations
+    const observerOptions = {
+        threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('fade-in');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+</body></html>

@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FAQs | Prime Agrisol</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Work+Sans:wght@600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#c7dde9",
+                        "tertiary-fixed": "#ffd9e2",
+                        "secondary-container": "#62b4fe",
+                        "on-surface-variant": "#40493d",
+                        "on-surface": "#071e27",
+                        "on-primary-container": "#cbffc2",
+                        "inverse-primary": "#88d982",
+                        "surface": "#f3faff",
+                        "on-primary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#ffedf0",
+                        "primary-fixed-dim": "#88d982",
+                        "secondary-fixed-dim": "#99cbff",
+                        "tertiary": "#923357",
+                        "on-tertiary-fixed": "#3f001c",
+                        "surface-container-highest": "#cfe6f2",
+                        "inverse-on-surface": "#dff4ff",
+                        "surface-bright": "#f3faff",
+                        "secondary": "#00629e",
+                        "primary-container": "#2e7d32",
+                        "secondary-fixed": "#cfe5ff",
+                        "outline-variant": "#bfcaba",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed-variant": "#7f2448",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#cfe6f2",
+                        "on-primary-fixed-variant": "#005312",
+                        "on-primary-fixed": "#002204",
+                        "surface-tint": "#1b6d24",
+                        "outline": "#707a6c",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#ffb1c7",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed-variant": "#004a78",
+                        "on-secondary-fixed": "#001d34",
+                        "inverse-surface": "#1e333c",
+                        "on-secondary-container": "#004470",
+                        "tertiary-container": "#b14b6f",
+                        "surface-container-low": "#e6f6ff",
+                        "background": "#f3faff",
+                        "on-background": "#071e27",
+                        "on-secondary": "#ffffff",
+                        "surface-container": "#dbf1fe",
+                        "primary-fixed": "#a3f69c",
+                        "surface-container-high": "#d5ecf8",
+                        "surface-container-lowest": "#ffffff",
+                        "primary": "#0d631b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "section-padding": "80px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "margin-desktop": "48px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "h2": ["Work Sans"],
+                        "subheading": ["Work Sans"],
+                        "body-md": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "h1": ["Work Sans"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "h2": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "subheading": ["18px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+        .accordion-item:focus-within .accordion-content {
+            max-height: 1000px; /* Increased for longer content */
+        }
+        .accordion-item:focus-within .chevron-icon {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- Navigation -->
+<header class="bg-white/95 backdrop-blur-md sticky top-0 z-50 border-b border-slate-100 shadow-sm shadow-green-900/5">
+<div class="max-w-7xl mx-auto flex items-center justify-between px-8 py-4">
+<div class="flex items-center gap-3">
+<img class="h-10 w-auto flex-shrink-0" src="assets/image.png" alt="Prime Agrisol Logo">
+<span class="text-2xl font-bold text-green-800 tracking-tight font-h2">Prime Agrisol</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md" href="home.html">Home</a>
+<a class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md" href="about_us.html">About Us</a>
+<div class="relative group">
+<a href="services.html" class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md flex items-center gap-1">
+  Services 
+  <span class="material-symbols-outlined text-sm">expand_more</span>
+</a>
+<!-- Dropdown Services -->
+<div class="absolute top-full left-0 w-64 bg-white shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 border border-slate-100 z-50">
+<div class="p-2 flex flex-col">
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="irrigation_services.html">Irrigation Design &amp; Installation</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="landscape_services.html">Landscape Design &amp; Installation</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="solar_services.html">Smart Solar Solutions</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="design_consultancy_services.html">Design Consultancy</a>
+</div>
+</div>
+</div>
+<div class="relative group">
+<a href="products.html" class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md flex items-center gap-1">
+  Products 
+  <span class="material-symbols-outlined text-sm">expand_more</span>
+</a>
+<!-- Dropdown Products -->
+<div class="absolute top-full left-0 w-64 bg-white shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 border border-slate-100 z-50">
+<div class="p-2 flex flex-col">
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="irrigation_kits_products.html">Irrigation Kits</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="drip_accessories_products.html">Drip Irrigation Accessories</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="sprinkler_lawn_products.html">Sprinkler &amp; Lawn Irrigation</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="filtration_fertigation_products.html">Filteration &amp; Fertigation</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="valves_monitoring_products.html">Valves &amp; Monitoring</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="automation_controllers_products.html">Automation &amp; Controllers</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="landscape_products.html">Landscape &amp; Garden Products</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="pumps_products.html">Pumps</a>
+</div>
+</div>
+</div>
+<a class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md" href="blog.html">Blog</a>
+<a class="text-green-700 font-semibold border-b-2 border-green-700 pb-1 font-body-md" href="faqs.html">FAQ</a>
+</nav>
+<div class="flex items-center gap-6">
+<a class="bg-primary text-white px-6 py-2 rounded-full font-bold transition-all hover:bg-primary-container hidden md:block" href="contact_us.html">Contact</a>
+<button class="p-2 md:hidden" onclick="document.getElementById('nav-drawer').classList.toggle('translate-x-full')">
+<span class="material-symbols-outlined text-slate-800">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Mobile Drawer -->
+<div class="fixed inset-0 z-[60] bg-white translate-x-full transition-transform duration-300 md:hidden overflow-y-auto" id="nav-drawer">
+<div class="p-8">
+<div class="flex justify-between items-center mb-10">
+<span class="text-2xl font-bold text-green-800 font-h2">Menu</span>
+<button onclick="document.getElementById('nav-drawer').classList.add('translate-x-full')">
+<span class="material-symbols-outlined text-slate-800">close</span>
+</button>
+</div>
+<nav class="flex flex-col gap-6 text-lg font-medium">
+<a class="text-slate-600" href="home.html">Home</a>
+<a class="text-slate-600" href="about_us.html">About Us</a>
+<a class="text-slate-600" href="services.html">Services</a>
+<a class="text-slate-600" href="products.html">Products</a>
+<a class="text-slate-600" href="blog.html">Blog</a>
+<a class="text-green-700" href="faqs.html">FAQ</a>
+<a class="text-slate-600" href="contact_us.html">Contact</a>
+</nav>
+</div>
+</div>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[400px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Agricultural Landscape" class="w-full h-full object-cover" data-alt="Aerial view of a perfectly geometric circular irrigation field in a lush green valley during sunrise with soft morning mist" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFX2k16wEEh-fLGNly0kjZ58m3JVJQTr0HpXU-y1XuH5ck2_ebmotLrA2ZfNOQbkL02-PAMzPc9uEd4acjnR-UdedQ43LQiJC0qu7hBiG0tNZ9HRkbvWc8pAspImahAYW8WJo2ziQcJ58ghmtfDosWdyqx-wAH_XfzcfDtUZjsmMZZ4CUVt9w9ciD8SapMbesp-qdpjusSAFW6YrFx_y26plcmglS_XFHAmF0QHx-9mIaTsjgprLZJL2rtE4Njyl5qRl1ZrLnaSGWD"/>
+<div class="absolute inset-0 bg-primary/40 backdrop-blur-[2px]"></div>
+</div>
+<div class="relative z-10 text-center px-4">
+<span class="text-white/90 font-label-caps uppercase tracking-widest mb-4 block">Knowledge Hub</span>
+<h1 class="font-h1 text-h1 text-white mb-6">Frequently Asked Questions (FAQs)</h1>
+<p class="text-white/90 max-w-2xl mx-auto font-body-lg">Find comprehensive answers regarding our precision irrigation systems, sustainable resource management, and engineering consultancy services.</p>
+</div>
+</section>
+<!-- FAQ Content -->
+<section class="py-section-padding px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Sidebar Navigation (Desktop) -->
+<aside class="hidden lg:block lg:col-span-3">
+<nav class="sticky top-32 space-y-2">
+<h3 class="font-subheading text-primary mb-6">Categories</h3>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl bg-primary-fixed text-primary font-bold transition-all" href="#general">
+<span class="material-symbols-outlined">info</span> General Services
+                            </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-600 hover:bg-surface-container transition-all" href="#irrigation">
+<span class="material-symbols-outlined">water_drop</span> Irrigation
+                            </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-600 hover:bg-surface-container transition-all" href="#landscape">
+<span class="material-symbols-outlined">park</span> Landscape
+                            </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-600 hover:bg-surface-container transition-all" href="#solar">
+<span class="material-symbols-outlined">wb_sunny</span> Solar Power
+                            </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-600 hover:bg-surface-container transition-all" href="#technical">
+<span class="material-symbols-outlined">architecture</span> Tech Support
+                            </a>
+</nav>
+</aside>
+<!-- Accordion Groups -->
+<div class="lg:col-span-9 space-y-16">
+<!-- General Services -->
+<div class="scroll-mt-32" id="general">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">info</span>
+</div>
+<h2 class="font-h2 text-h2 text-on-surface">General Services</h2>
+</div>
+<div class="space-y-4">
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">What services does Prime Agrisol provide?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            We offer end-to-end solutions including precision irrigation design, engineering consultancy, landscape design, solar energy integration for agriculture, and comprehensive technical feasibility studies.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">Which regions do you currently serve?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            We operate globally with specialized focus areas in high-demand agricultural zones including North America, EMEA (Europe, Middle East, Africa), and Southeast Asia.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">Do you provide support in the Gulf region?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            Yes, we have a dedicated presence in the Gulf, providing specialized desert irrigation solutions and localized technical support for both public and private sectors.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">Can you visit our site for an initial assessment?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            Absolutely. We conduct site visits for topographic surveys, soil testing, and water resource analysis to ensure our designs are perfectly tailored to your land's specific needs.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">What kind of engineering drawings do you provide?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            We provide full AutoCAD and 3D modeling for irrigation layouts, pumping stations, piping networks, and electrical diagrams required for system implementation and regulatory approvals.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">What types of projects do you handle?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            We handle projects ranging from small-scale private landscape designs to multi-thousand-hectare commercial agricultural developments and large-scale government infrastructure projects.
+                                        </div>
+</div>
+</div>
+</div>
+</div>
+<!-- Irrigation -->
+<div class="scroll-mt-32" id="irrigation">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary">water_drop</span>
+</div>
+<h2 class="font-h2 text-h2 text-on-surface">Irrigation Solutions</h2>
+</div>
+<div class="space-y-4">
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">What types of irrigation systems do you design?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            Our expertise covers Drip Irrigation, Sprinkler Systems, Center Pivots, Subsurface Irrigation, and Bubbler systems for orchards.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">Why is drip irrigation better than flood irrigation?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            Drip irrigation delivers water directly to the root zone, reducing evaporation and runoff, resulting in up to 90% water efficiency compared to 40-50% for flood irrigation.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">How do center pivot systems work for large farms?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            They consist of a self-propelled sprinkler system that rotates around a central pivot point, ideal for large-scale row crops like corn or wheat with minimal labor requirements.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">What role does filtration play in irrigation?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            Proper filtration prevents emitters and nozzles from clogging due to sediment or algae, ensuring long-term system reliability and uniform water distribution.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">Can you automate my existing irrigation system?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            Yes, we can retrofit manual systems with smart controllers, moisture sensors, and automated valves that can be managed via mobile apps or desktop dashboards.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">How much water can your systems save?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            On average, our clients report a 30-50% reduction in water usage compared to traditional methods, achieved through AI-monitored precision delivery.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">Do you integrate with farm management software?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            Yes, our PrimeFlow systems include robust API integrations for most major FMS platforms, allowing seamless data synchronization.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">What is fertigation and do you support it?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            Fertigation is the injection of fertilizers into the irrigation system. We design high-precision injection units that ensure balanced nutrient delivery directly to crop roots.
+                                        </div>
+</div>
+</div>
+</div>
+</div>
+<!-- Landscape -->
+<div class="scroll-mt-32" id="landscape">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary">park</span>
+</div>
+<h2 class="font-h2 text-h2 text-on-surface">Landscape Design</h2>
+</div>
+<div class="space-y-4">
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">What does your landscape design scope include?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            We cover conceptual planning, plant selection, irrigation design, hardscape layout (walkways, patios), lighting design, and water features.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">Do you handle both softscape and hardscape?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            Yes, we design the "soft" living elements (plants, turf) and "hard" structural elements (walls, pavers) to create a cohesive aesthetic and functional space.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">Can you design rooftop or vertical gardens?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            Yes, we specialize in urban greening solutions, including lightweight rooftop substrate designs and automated vertical wall irrigation systems.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">What is kitchen gardening?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            It's the practice of growing your own vegetables, herbs, and fruits in a home landscape. We design efficient, beautiful raised beds and irrigation for edible gardens.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">Do you provide maintenance for landscapes?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            While we primarily focus on design and engineering, we provide comprehensive maintenance manuals and can recommend trusted local contractors for ongoing care.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">How do you select plants for a design?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            We use a "Right Plant, Right Place" philosophy, selecting species based on local climate, soil type, sun exposure, and the client's desired level of maintenance.
+                                        </div>
+</div>
+</div>
+</div>
+</div>
+<!-- Solar Power -->
+<div class="scroll-mt-32" id="solar">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary">wb_sunny</span>
+</div>
+<h2 class="font-h2 text-h2 text-on-surface">Solar Power Integration</h2>
+</div>
+<div class="space-y-4">
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">What is the typical payback period for solar irrigation?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            Depending on energy costs and system size, most agricultural clients see a full Return on Investment (ROI) within 3 to 5 years through energy savings.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">Do you provide residential solar solutions?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            Yes, we design rooftop solar systems for residences to power home appliances and landscape irrigation systems efficiently.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">What are the benefits of solar for farms?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            Solar reduces operating costs, provides energy independence in remote areas, and qualifies many farms for sustainability grants and carbon credits.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">Can solar power run high-pressure pumps?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            Yes, we use Variable Frequency Drives (VFDs) and high-efficiency panels to ensure solar systems can provide enough torque and power for even heavy-duty irrigation pumps.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">How do you integrate solar with the grid?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            We design "On-Grid" systems with net metering that allow you to sell excess power back to the utility, or "Hybrid" systems with battery backup for off-grid reliability.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">What maintenance is required for solar panels?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            Maintenance is minimal, primarily involving periodic cleaning of dust and checking electrical connections to ensure peak performance.
+                                        </div>
+</div>
+</div>
+</div>
+</div>
+<!-- Feasibility & Technical Support -->
+<div class="scroll-mt-32" id="technical">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">architecture</span>
+</div>
+<h2 class="font-h2 text-h2 text-on-surface">Feasibility &amp; Technical Support</h2>
+</div>
+<div class="space-y-4">
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">What is a technical feasibility study?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            It's a comprehensive analysis of water resources, soil, topography, and climate to determine the viability of a proposed project and the best technical approach.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">What is included in the ROI analysis?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            We provide topographic surveys, water quality analysis, soil moisture profiling, and a complete ROI projection based on 10-year climatic and market data.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">Do you provide installation supervision?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            Yes, our engineers provide on-site supervision to ensure that the installation matches the design specifications and technical standards perfectly.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">Can you help with system optimization?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            Yes, we analyze current performance and provide data-driven recommendations to reduce energy and water consumption in existing systems.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">What kind of long-term support do you offer?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            We offer annual system health checks, software updates for smart controllers, and technical training for your on-site staff.
+                                        </div>
+</div>
+</div>
+<div class="accordion-item group border border-slate-200 bg-white rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<button class="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none">
+<span class="font-subheading text-on-surface">Are your designs compliant with local standards?</span>
+<span class="material-symbols-outlined text-slate-400 transition-transform duration-300 chevron-icon">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-8 pb-6 text-slate-600 font-body-md border-t border-slate-50 pt-4">
+                                            Yes, all our engineering designs are developed to meet or exceed local municipal and international agricultural standards (ISO/ASABE).
+                                        </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="bg-secondary-container/10 py-section-padding">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center">
+<div class="max-w-3xl mx-auto bg-white p-12 rounded-[2rem] shadow-xl shadow-secondary/5 border border-slate-100">
+<h2 class="font-h2 text-h2 mb-6 text-on-surface">Still have questions?</h2>
+<p class="text-body-lg text-slate-600 mb-8">Our expert engineering team is available for deep-dive technical consultations to help optimize your specific resources.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<button class="bg-primary-container text-white px-10 py-4 rounded-xl font-bold hover:bg-green-800 transition-all flex items-center justify-center gap-2">
+                            Contact Support <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="border-2 border-secondary text-secondary px-10 py-4 rounded-xl font-bold hover:bg-secondary hover:text-white transition-all flex items-center justify-center gap-2">
+                            Download Brochure <span class="material-symbols-outlined">download</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 border-t border-slate-200">
+<div class="max-w-7xl mx-auto px-8 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="col-span-1 md:col-span-1">
+<span class="text-xl font-bold text-green-800 mb-4 block font-h2">Prime Agrisol</span>
+<p class="text-slate-500 text-sm leading-relaxed font-body-md">
+                Leading Pakistan's transition to precision irrigation through advanced engineering and sustainable resource management.
+            </p>
+<div class="flex gap-4 mt-6">
+<span class="material-symbols-outlined text-green-700 cursor-pointer" data-icon="facebook">social_leaderboard</span>
+<span class="material-symbols-outlined text-green-700 cursor-pointer" data-icon="language">language</span>
+<span class="material-symbols-outlined text-green-700 cursor-pointer" data-icon="share">share</span>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-on-surface mb-6 font-subheading">Navigation</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="home.html">Home</a></li>
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="about_us.html">About Us</a></li>
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="services.html">Services</a></li>
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="products.html">Products</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-on-surface mb-6 font-subheading">Kits</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="irrigation_kits_products.html">Drip Systems</a></li>
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="sprinkler_lawn_products.html">Mist Nozzles</a></li>
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="pumps_products.html">Pumps</a></li>
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="automation_controllers_products.html">Controllers</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-on-surface mb-6 font-subheading">Contact Info</h4>
+<ul class="space-y-4">
+<li class="flex items-start gap-3 text-slate-500 font-body-md">
+<span class="material-symbols-outlined text-green-700" data-icon="location_on">location_on</span>
+<span>Plot 45-C, Phase II Ext, DHA, Karachi, Pakistan</span>
+</li>
+<li class="flex items-center gap-3 text-slate-500 font-body-md">
+<span class="material-symbols-outlined text-green-700" data-icon="call">call</span>
+<span>+92 21 3500 0000</span>
+</li>
+<li class="flex items-center gap-3 text-slate-500 font-body-md">
+<span class="material-symbols-outlined text-green-700" data-icon="mail">mail</span>
+<span>info@primeagrisol.com</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 py-6 border-t border-slate-200">
+<div class="flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-slate-500 text-sm font-body-md">© 2024 Prime Agrisol. Precision Irrigation &amp; Resource Management.</p>
+<div class="flex gap-6 text-sm text-slate-400">
+<a class="hover:text-green-700 transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-green-700 transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

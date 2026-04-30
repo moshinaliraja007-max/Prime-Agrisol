@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Valves &amp; Monitoring | Prime Agrisol</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-error-container": "#93000a",
+                "surface-tint": "#1b6d24",
+                "tertiary-fixed-dim": "#ffb1c7",
+                "on-secondary-container": "#004470",
+                "surface-container-low": "#e6f6ff",
+                "surface": "#f3faff",
+                "outline": "#707a6c",
+                "on-tertiary": "#ffffff",
+                "background": "#f3faff",
+                "secondary-container": "#62b4fe",
+                "on-tertiary-container": "#ffedf0",
+                "on-primary": "#ffffff",
+                "on-primary-fixed": "#002204",
+                "primary-fixed-dim": "#88d982",
+                "on-surface": "#071e27",
+                "surface-dim": "#c7dde9",
+                "inverse-on-surface": "#dff4ff",
+                "on-tertiary-fixed-variant": "#7f2448",
+                "on-tertiary-fixed": "#3f001c",
+                "on-primary-fixed-variant": "#005312",
+                "surface-container-highest": "#cfe6f2",
+                "surface-variant": "#cfe6f2",
+                "primary-fixed": "#a3f69c",
+                "tertiary": "#923357",
+                "tertiary-fixed": "#ffd9e2",
+                "surface-container-lowest": "#ffffff",
+                "on-secondary-fixed": "#001d34",
+                "inverse-primary": "#88d982",
+                "on-secondary": "#ffffff",
+                "error": "#ba1a1a",
+                "on-background": "#071e27",
+                "secondary-fixed": "#cfe5ff",
+                "outline-variant": "#bfcaba",
+                "primary-container": "#2e7d32",
+                "on-secondary-fixed-variant": "#004a78",
+                "secondary": "#00629e",
+                "on-primary-container": "#cbffc2",
+                "primary": "#0d631b",
+                "tertiary-container": "#b14b6f",
+                "on-error": "#ffffff",
+                "secondary-fixed-dim": "#99cbff",
+                "on-surface-variant": "#40493d",
+                "inverse-surface": "#1e333c",
+                "error-container": "#ffdad6",
+                "surface-container": "#dbf1fe",
+                "surface-container-high": "#d5ecf8",
+                "surface-bright": "#f3faff"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+            },
+            "spacing": {
+                "unit": "8px",
+                "section-padding": "80px",
+                "container-max": "1280px",
+                "margin-mobile": "16px",
+                "margin-desktop": "48px",
+                "gutter": "24px"
+            },
+            "fontFamily": {
+                "subheading": ["Work Sans"],
+                "h1": ["Work Sans"],
+                "body-lg": ["Inter"],
+                "label-caps": ["Inter"],
+                "h2": ["Work Sans"],
+                "body-md": ["Inter"]
+            },
+            "fontSize": {
+                "subheading": ["18px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                "h2": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .product-card-shadow {
+            box-shadow: 0 4px 20px rgba(46, 125, 50, 0.05);
+        }
+        .product-card-shadow:hover {
+            box-shadow: 0 10px 30px rgba(46, 125, 50, 0.12);
+            transform: translateY(-4px);
+        }
+        .card-animate {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-animate:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .hero-overlay {
+            background: linear-gradient(0deg, rgba(7, 30, 39, 0.7) 0%, rgba(7, 30, 39, 0.4) 100%);
+        }
+        .fade-in {
+            animation: fadeIn 1s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface">
+<!-- Navigation -->
+<header class="bg-white/95 backdrop-blur-md sticky top-0 z-50 border-b border-slate-100 shadow-sm shadow-green-900/5">
+<div class="max-w-7xl mx-auto flex items-center justify-between px-8 py-4">
+<div class="flex items-center gap-3">
+<img class="h-10 w-auto flex-shrink-0" src="assets/image.png" alt="Prime Agrisol Logo">
+<span class="text-2xl font-bold text-green-800 tracking-tight font-h2">Prime Agrisol</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md" href="home.html">Home</a>
+<a class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md" href="about_us.html">About Us</a>
+<div class="relative group">
+<a href="services.html" class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md flex items-center gap-1">
+  Services 
+  <span class="material-symbols-outlined text-sm">expand_more</span>
+</a>
+<!-- Dropdown Services -->
+<div class="absolute top-full left-0 w-64 bg-white shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 border border-slate-100 z-50">
+<div class="p-2 flex flex-col">
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="irrigation_services.html">Irrigation Design &amp; Installation</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="landscape_services.html">Landscape Design &amp; Installation</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="solar_services.html">Smart Solar Solutions</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="design_consultancy_services.html">Design Consultancy</a>
+</div>
+</div>
+</div>
+<div class="relative group">
+<a href="products.html" class="text-green-700 font-semibold border-b-2 border-green-700 pb-1 font-body-md flex items-center gap-1">
+  Products 
+  <span class="material-symbols-outlined text-sm">expand_more</span>
+</a>
+<!-- Dropdown Products -->
+<div class="absolute top-full left-0 w-64 bg-white shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 border border-slate-100 z-50">
+<div class="p-2 flex flex-col">
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="irrigation_kits_products.html">Irrigation Kits</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="drip_accessories_products.html">Drip Irrigation Accessories</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="sprinkler_lawn_products.html">Sprinkler &amp; Lawn Irrigation</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="filtration_fertigation_products.html">Filteration &amp; Fertigation</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="valves_monitoring_products.html">Valves &amp; Monitoring</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="automation_controllers_products.html">Automation &amp; Controllers</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="landscape_products.html">Landscape &amp; Garden Products</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="pumps_products.html">Pumps</a>
+</div>
+</div>
+</div>
+<a class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md" href="blog.html">Blog</a>
+<a class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md" href="faqs.html">FAQ</a>
+</nav>
+<div class="flex items-center gap-6">
+<a class="bg-primary text-white px-6 py-2 rounded-full font-bold transition-all hover:bg-primary-container hidden md:block" href="contact_us.html">Contact</a>
+<button class="p-2 md:hidden" onclick="document.getElementById('nav-drawer').classList.toggle('translate-x-full')">
+<span class="material-symbols-outlined text-slate-800">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Mobile Drawer -->
+<div class="fixed inset-0 z-[60] bg-white translate-x-full transition-transform duration-300 md:hidden overflow-y-auto" id="nav-drawer">
+<div class="p-8">
+<div class="flex justify-between items-center mb-10">
+<span class="text-2xl font-bold text-green-800 font-h2">Menu</span>
+<button onclick="document.getElementById('nav-drawer').classList.add('translate-x-full')">
+<span class="material-symbols-outlined text-slate-800">close</span>
+</button>
+</div>
+<nav class="flex flex-col gap-6 text-lg font-medium">
+<a class="text-slate-600" href="home.html">Home</a>
+<a class="text-slate-600" href="about_us.html">About Us</a>
+<a class="text-slate-600" href="services.html">Services</a>
+<a class="text-green-700" href="products.html">Products</a>
+<a class="text-slate-600" href="blog.html">Blog</a>
+<a class="text-slate-600" href="contact_us.html">Contact</a>
+</nav>
+</div>
+</div>
+<main class="pt-20">
+<!-- Centered Hero Section -->
+<section class="relative min-h-[60vh] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Irrigation control infrastructure" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGiNmja-Xm4qBIXb2rQofp_ChwfOio9pSI_R76tRukfblj-sh8I92Fa1lFZDacLiQcYw6MeK6Q5kxorH-7lcNZ-rbEZxotJuZecbg_rQCM4DVkKL8Sd_KlVvu6Ud7186dzkTp9eHFLv2EyXZjFMUitCLli3PFmc0UkFzKtHYB7fcmgNNz0TJRkaGwkdnBlC-jZN8coqegnaj1nc5OWlCWBtyM_vX_Spz6IXyxcLlEVs9K2v9sj-VdOvE3WIRuvJOAkA9SktpzkUHMQ"/>
+<div class="absolute inset-0 bg-black/40 backdrop-blur-[2px]"></div>
+</div>
+<div class="relative z-10 max-w-5xl mx-auto px-margin-mobile md:px-margin-desktop text-center">
+<div class="inline-block mb-6">
+<span class="font-label-caps text-primary-fixed uppercase tracking-[0.3em] bg-primary/20 backdrop-blur-md px-4 py-2 rounded-full">Control &amp; Precision</span>
+</div>
+<h1 class="font-h1 text-h1 text-white mb-6 md:text-[64px] lg:text-[72px] leading-[1.1]">
+            Valves &amp; Monitoring
+        </h1>
+<p class="font-subheading text-white/90 max-w-2xl mx-auto text-lg md:text-xl leading-relaxed">
+            Flow Control • Pressure Stability • System Safety. <br class="hidden md:block"/>
+            Smart control and monitoring components designed to ensure efficient irrigation system performance.
+        </p>
+</div>
+</section>
+<!-- Intro Content -->
+<section class="py-20 bg-surface">
+<div class="max-w-[800px] mx-auto px-4 text-center">
+<div class="w-16 h-1 bg-primary mx-auto mb-8 rounded-full"></div>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed italic">
+                    "Our valves and monitoring products help manage water flow, regulate pressure, improve system safety, and support reliable irrigation performance. From ball valves and pressure gauges to flow meters and air release valves, we offer practical control components for residential, landscape, and agricultural irrigation systems."
+                </p>
+</div>
+</section>
+<!-- Product Grid -->
+<section class="py-section-padding bg-surface">
+<div class="max-w-7xl mx-auto px-4 md:px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+<!-- 1. Ball Valves -->
+<div class="bg-white border border-slate-100 rounded-xl overflow-hidden transition-all duration-300 product-card-shadow group">
+<div class="aspect-[16/9] overflow-hidden">
+<img alt="Ball Valves" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A macro studio photograph of a high-grade uPVC ball valve with a bright red ergonomic handle, isolated against a crisp white background. The lighting is sharp and professional, highlighting the smooth texture of the gray plastic body and the precision of the threaded connections. The image reflects industrial reliability and durability in a modern irrigation context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYUqelHZkzCA14h2CGdXwHVEGuAnovoyEfGd0uPpSCWRG2Qku9SoeVxJkQ4QCgfPU_axwGH0MwYrHdRi3k_kUI7ezOlGm-6fepoLrRe_Pb8McFB9j_xZKTgIQaK4bicK4_gfZgWwqxhdPGrn6fxOFOK5GXjBFHiHMNYsQrGAdmg92o4tmBbbnJN04dfjNjmbxL4ByxGXpBDTWir6wlNzflT3R9q-oVa8O7YNnMXzs9YVzCOI72axZ6MKT0-XxCjvvFNSgJXorah9i3"/>
+</div>
+<div class="p-8 space-y-4">
+<span class="font-label-caps text-tertiary">Flow Control</span>
+<h2 class="font-h2 text-h2 text-green-900">Ball Valves</h2>
+<p class="font-body-md text-on-surface-variant">Reliable shut-off and flow control valves for irrigation systems.</p>
+<div class="pt-4 border-t border-slate-50 space-y-2">
+<p class="text-sm font-semibold text-green-800"><span class="text-slate-400 font-normal">Best For:</span> Mainline, submain, valve manifolds, tank connections.</p>
+<p class="text-sm"><span class="text-slate-400">Material:</span> uPVC, PP</p>
+<p class="text-sm"><span class="text-slate-400">Sizes:</span> 20 mm – 90 mm</p>
+<ul class="text-sm space-y-1 pt-2">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-green-600 text-lg" data-icon="check_circle">check_circle</span> Precise flow control</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-green-600 text-lg" data-icon="check_circle">check_circle</span> Durable construction</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-green-600 text-lg" data-icon="check_circle">check_circle</span> Easy installation</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- 2. Pressure Gauges -->
+<div class="bg-white border border-slate-100 rounded-xl overflow-hidden transition-all duration-300 product-card-shadow group">
+<div class="aspect-[16/9] overflow-hidden">
+<img alt="Pressure Gauges" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Close-up photograph of a stainless steel liquid-filled pressure gauge mounted on a professional irrigation system. The gauge face shows clear black and red markings with a high-contrast needle against a clean white dial. The background features blurred engineering components in primary green and steel tones, conveying a sense of high-precision monitoring and system safety." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXF8vsJKyeENAV-2AiYUtbA_BM321JJoO6FWxUX9Aa9qDn2wST7MoIKCDZ75J4BwjJwgtWXb2G_V7MpusO6IfK8xH4Yk89_upu7-0JdKnbjYKbghBjoVJ2L8XL0jHmHLD-HuX_ig06_7C_T9h17-sQH3P9fGonp64EncNzU2A3OBKlwozUlpoFQJksY8buedYhBTqCRXEIrP_l4Y8YEHW80Hkjo0_v_xxnjSmyegMvF311l4FfmVmK3QrhAfoV-QePkuhTXbhQpr_l"/>
+</div>
+<div class="p-8 space-y-4">
+<span class="font-label-caps text-tertiary">Monitoring</span>
+<h2 class="font-h2 text-h2 text-green-900">Pressure Gauges</h2>
+<p class="font-body-md text-on-surface-variant">Monitoring gauges for checking and managing system pressure.</p>
+<div class="pt-4 border-t border-slate-50 space-y-2">
+<p class="text-sm font-semibold text-green-800"><span class="text-slate-400 font-normal">Use:</span> Monitor irrigation system pressure performance.</p>
+<p class="text-sm"><span class="text-slate-400">Range Options:</span> 0–6 bar, 0–10 bar, 0–16 bar</p>
+<ul class="text-sm space-y-1 pt-2">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-green-600 text-lg" data-icon="check_circle">check_circle</span> Pressure monitoring</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-green-600 text-lg" data-icon="check_circle">check_circle</span> System troubleshooting support</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-green-600 text-lg" data-icon="check_circle">check_circle</span> Performance optimization</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- 3. Air Release Valves -->
+<div class="bg-white border border-slate-100 rounded-xl overflow-hidden transition-all duration-300 product-card-shadow group">
+<div class="aspect-[16/9] overflow-hidden">
+<img alt="Air Release Valves" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A professional product shot of a black kinetic air release valve installed at the high point of an irrigation pipeline. The valve is surrounded by bright green agricultural fields, bathed in soft afternoon light. The composition focuses on the technical details of the valve body, emphasizing its role in maintaining flow efficiency and protecting pipelines from air-lock issues." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCU-XtP-6y-bBDFX63X_EyNzzCn5A0ee3HZLOqG4N_RAxSaO1HG9gL6XfYg6dBDghf-zp1tXGcX0EkzJLJcsuysPoIdssYPnDcYCee9ezGpJv04f_xBoFI0L7oDF-skttnhEVBI1hjWcGR5FII9_rDSPT0Efc-AdbKxgv8-su3ikHUe9OCEZRlM7Bvn-bwK7Fv9yAhe_hsMPS0fcAXddglxW24bqquZuPAY2tszftpnt7rfqhWHOnvkN_X541WG6Rwlnuux-aaQkIBx"/>
+</div>
+<div class="p-8 space-y-4">
+<span class="font-label-caps text-tertiary">System Protection</span>
+<h2 class="font-h2 text-h2 text-green-900">Air Release Valves</h2>
+<p class="font-body-md text-on-surface-variant">Valves designed to remove trapped air from pipelines.</p>
+<div class="pt-4 border-t border-slate-50 space-y-2">
+<p class="text-sm font-semibold text-green-800"><span class="text-slate-400 font-normal">Best For:</span> High points of mainline and submain.</p>
+<p class="text-sm"><span class="text-slate-400">Sizes:</span> ½" – 2"</p>
+<ul class="text-sm space-y-1 pt-2">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-green-600 text-lg" data-icon="check_circle">check_circle</span> Prevent air lock issues</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-green-600 text-lg" data-icon="check_circle">check_circle</span> Improve flow efficiency</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-green-600 text-lg" data-icon="check_circle">check_circle</span> Support system protection</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- 4. Non-Return / Check Valves -->
+<div class="bg-white border border-slate-100 rounded-xl overflow-hidden transition-all duration-300 product-card-shadow group">
+<div class="aspect-[16/9] overflow-hidden">
+<img alt="Check Valves" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="An industrial-style photograph of a high-strength spring check valve integrated into a modern water pumping station. The valve body is metallic with a durable protective coating, set against a background of clean concrete and blue steel pipes. The lighting is bright and even, highlighting the robust construction required for reverse flow protection and long-term system safety." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDA-efOIv7JQRbPNovfV8j58-MFHJydcivTEieJKj8j_EJm0p08yQS1kgSMso0bmg8J82XzRa343CC3RhFp5JgHrRLbt0OS8C54CnGlW3chTmWeWNVpFUpzZjQck2KQuyX2IOf3igEu7LbY5I9PMpS38aa6RMUUxXihPJTRmuwJfi5j2HvA_4wvj1qdfvYbS9wxif6siLvR2MSpDbakD6Sh_mNzSIqb4qV4lnuHFi2-W6XHtGGICjLBsy8s_k6Wsg-rE4C3njvsQsD"/>
+</div>
+<div class="p-8 space-y-4">
+<span class="font-label-caps text-tertiary">Safety</span>
+<h2 class="font-h2 text-h2 text-green-900">Non-Return / Check Valves</h2>
+<p class="font-body-md text-on-surface-variant">Prevent reverse flow and protect irrigation systems.</p>
+<div class="pt-4 border-t border-slate-50 space-y-2">
+<p class="text-sm font-semibold text-green-800"><span class="text-slate-400 font-normal">Use:</span> Prevent water backflow.</p>
+<p class="text-sm"><span class="text-slate-400">Sizes:</span> ½" – 3"</p>
+<ul class="text-sm space-y-1 pt-2">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-green-600 text-lg" data-icon="check_circle">check_circle</span> Reverse flow protection</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-green-600 text-lg" data-icon="check_circle">check_circle</span> System safety support</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-green-600 text-lg" data-icon="check_circle">check_circle</span> Durable valve body</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- 5. Valve Boxes -->
+<div class="bg-white border border-slate-100 rounded-xl overflow-hidden transition-all duration-300 product-card-shadow group">
+<div class="aspect-[16/9] overflow-hidden">
+<img alt="Valve Boxes" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A high-quality landscape photograph showing a green rectangular valve box flush-mounted in a manicured lawn. The image illustrates the 'Landscape Zone' application, with soft sunlight highlighting the textured lid of the box and the vibrant green of the surrounding grass. It emphasizes a clean, professional aesthetic for residential and commercial irrigation access points." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAy_tQrWKvSoWeK5a3ZOZK5iArrGtPlWz4MElZUjWiYMtYFYns1tou47Wa8WN8sPfd9OYqFd4hNVBoJt2UC9ecZ1t8ec4V6maB-Ho_STSjMZGwu_F7DGyXTC8o2nv4kDokcvZC3If2epTHdV-gyDWGCIr9ZprCRsn_6_717LHJPLhUmf0rEweG7AgvMBsZKIaKceJksK0BW-T65bUOTNPq_c9o_qrxp7CdkhCCJaEiVOrWAXXNjv4i6BxJwveHyc6r8gSW6W33pyPhG"/>
+</div>
+<div class="p-8 space-y-4">
+<span class="font-label-caps text-tertiary">Access</span>
+<h2 class="font-h2 text-h2 text-green-900">Valve Boxes</h2>
+<p class="font-body-md text-on-surface-variant">Protective access boxes for buried valves.</p>
+<div class="pt-4 border-t border-slate-50 space-y-2">
+<p class="text-sm font-semibold text-green-800"><span class="text-slate-400 font-normal">Best For:</span> Landscape zones, residential &amp; commercial projects.</p>
+<p class="text-sm"><span class="text-slate-400">Types:</span> Round, Rectangular, Heavy Duty</p>
+<ul class="text-sm space-y-1 pt-2">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-green-600 text-lg" data-icon="check_circle">check_circle</span> Protect buried components</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-green-600 text-lg" data-icon="check_circle">check_circle</span> Easy maintenance access</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-green-600 text-lg" data-icon="check_circle">check_circle</span> Durable construction</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- 6. Flow / Water Meters -->
+<div class="bg-white border border-slate-100 rounded-xl overflow-hidden transition-all duration-300 product-card-shadow group">
+<div class="aspect-[16/9] overflow-hidden">
+<img alt="Flow Meters" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A clean, clinical product photograph of a digital water flow meter with an LCD display. The device is connected to a white sub-main pipe in a modern greenhouse environment. Bright, natural lighting highlights the digital interface and the precision engineering of the unit. The image represents cutting-edge water management and performance tracking in sustainable agriculture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSKwVCUHS24h0Yo5Qit4trQMOpPQrdNtCTMEWXTcp9EdgFpa6TybT70kLTsUgrkQJs6QxogH20p1okXR0FvPc81YbpZX6HRRr0DsJhKQ7zNF0AuIvuMXKZxmfJltFoRHEg-ZaSLoS9dvOcQWOp0C1F714e_KWKnGlyU35AOi3OWaeh_eqjDVgozf2YTZGy_SRcZbtJppHcBndVrcN-dAdd1arn9QwmB-0OaQDYyr4RFUE9w5QD5Bsu1_FZMKpQZmH43ra0-HEu-PlW"/>
+</div>
+<div class="p-8 space-y-4">
+<span class="font-label-caps text-tertiary">Management</span>
+<h2 class="font-h2 text-h2 text-green-900">Flow / Water Meters</h2>
+<p class="font-body-md text-on-surface-variant">Measure water flow and consumption for monitoring and management.</p>
+<div class="pt-4 border-t border-slate-50 space-y-2">
+<p class="text-sm font-semibold text-green-800"><span class="text-slate-400 font-normal">Best For:</span> Agriculture, landscape zones, water management.</p>
+<p class="text-sm"><span class="text-slate-400">Types:</span> Mechanical, Digital | <span class="text-slate-400">Sizes:</span> 1" – 3"</p>
+<ul class="text-sm space-y-1 pt-2">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-green-600 text-lg" data-icon="check_circle">check_circle</span> Flow monitoring</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-green-600 text-lg" data-icon="check_circle">check_circle</span> Water-use tracking</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-green-600 text-lg" data-icon="check_circle">check_circle</span> Performance management support</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA / Contact Minimal -->
+<section class="py-24 bg-green-900 text-white">
+<div class="max-w-7xl mx-auto px-4 text-center space-y-8">
+<h2 class="font-h2 text-h2 text-primary-fixed">Ready to Optimize Your Flow?</h2>
+<p class="font-body-lg text-primary-container max-w-2xl mx-auto">Our engineering team is ready to help you select the right monitoring and control components for your specific requirements.</p>
+<div class="pt-8 flex flex-col md:flex-row justify-center gap-6">
+<a class="px-8 py-4 bg-primary-fixed text-on-primary-fixed font-bold rounded-lg hover:bg-white transition-colors duration-300" href="#">Request Technical Specs</a>
+<a class="px-8 py-4 border-2 border-primary-fixed text-primary-fixed font-bold rounded-lg hover:bg-primary-fixed/10 transition-colors duration-300" href="#">Contact Engineering</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 border-t border-slate-200">
+<div class="max-w-7xl mx-auto px-8 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="col-span-1 md:col-span-1">
+<span class="text-xl font-bold text-green-800 mb-4 block font-h2">Prime Agrisol</span>
+<p class="text-slate-500 text-sm leading-relaxed font-body-md">
+                Leading Pakistan's transition to precision irrigation through advanced engineering and sustainable resource management.
+            </p>
+<div class="flex gap-4 mt-6">
+<span class="material-symbols-outlined text-green-700 cursor-pointer" data-icon="facebook">social_leaderboard</span>
+<span class="material-symbols-outlined text-green-700 cursor-pointer" data-icon="language">language</span>
+<span class="material-symbols-outlined text-green-700 cursor-pointer" data-icon="share">share</span>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-on-surface mb-6 font-subheading">Navigation</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="#">Home</a></li>
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="#">About Us</a></li>
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="#">Services</a></li>
+<li><a class="text-green-700 underline font-body-md" href="#">Products</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-on-surface mb-6 font-subheading">Kits</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="#">Drip Systems</a></li>
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="#">Mist Nozzles</a></li>
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="#">Rain Guns</a></li>
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="#">Controllers</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-on-surface mb-6 font-subheading">Contact Info</h4>
+<ul class="space-y-4">
+<li class="flex items-start gap-3 text-slate-500 font-body-md">
+<span class="material-symbols-outlined text-green-700" data-icon="location_on">location_on</span>
+<span>Plot 45-C, Phase II Ext, DHA, Karachi, Pakistan</span>
+</li>
+<li class="flex items-center gap-3 text-slate-500 font-body-md">
+<span class="material-symbols-outlined text-green-700" data-icon="call">call</span>
+<span>+92 21 3500 0000</span>
+</li>
+<li class="flex items-center gap-3 text-slate-500 font-body-md">
+<span class="material-symbols-outlined text-green-700" data-icon="mail">mail</span>
+<span>info@primeagrisol.com</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 py-6 border-t border-slate-200">
+<div class="flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-slate-500 text-sm font-body-md">© 2024 Prime Agrisol. Precision Irrigation &amp; Resource Management.</p>
+<div class="flex gap-6 text-sm text-slate-400">
+<a class="hover:text-green-700 transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-green-700 transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+    // Simple intersection observer for animations
+    const observerOptions = {
+        threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('fade-in');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+</body></html>

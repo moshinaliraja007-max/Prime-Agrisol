@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sprinkler &amp; Lawn Irrigation | Prime Agrisol</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700;800;900&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#c7dde9",
+                        "tertiary-fixed": "#ffd9e2",
+                        "secondary-container": "#62b4fe",
+                        "on-surface-variant": "#40493d",
+                        "on-surface": "#071e27",
+                        "on-primary-container": "#cbffc2",
+                        "inverse-primary": "#88d982",
+                        "surface": "#f3faff",
+                        "on-primary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#ffedf0",
+                        "primary-fixed-dim": "#88d982",
+                        "secondary-fixed-dim": "#99cbff",
+                        "tertiary": "#923357",
+                        "on-tertiary-fixed": "#3f001c",
+                        "surface-container-highest": "#cfe6f2",
+                        "inverse-on-surface": "#dff4ff",
+                        "surface-bright": "#f3faff",
+                        "secondary": "#00629e",
+                        "primary-container": "#2e7d32",
+                        "secondary-fixed": "#cfe5ff",
+                        "outline-variant": "#bfcaba",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed-variant": "#7f2448",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#cfe6f2",
+                        "on-primary-fixed-variant": "#005312",
+                        "on-primary-fixed": "#002204",
+                        "surface-tint": "#1b6d24",
+                        "outline": "#707a6c",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#ffb1c7",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed-variant": "#004a78",
+                        "on-secondary-fixed": "#001d34",
+                        "inverse-surface": "#1e333c",
+                        "on-secondary-container": "#004470",
+                        "tertiary-container": "#b14b6f",
+                        "surface-container-low": "#e6f6ff",
+                        "background": "#f3faff",
+                        "on-background": "#071e27",
+                        "on-secondary": "#ffffff",
+                        "surface-container": "#dbf1fe",
+                        "primary-fixed": "#a3f69c",
+                        "surface-container-high": "#d5ecf8",
+                        "surface-container-lowest": "#ffffff",
+                        "primary": "#0d631b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "section-padding": "80px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "margin-desktop": "48px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "h2": ["Work Sans"],
+                        "subheading": ["Work Sans"],
+                        "body-md": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "h1": ["Work Sans"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "h2": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "subheading": ["18px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(8px);
+        }
+        .hero-gradient {
+            background: linear-gradient(rgba(7, 30, 39, 0.6), rgba(7, 30, 39, 0.8)), url('https://images.unsplash.com/photo-1563514227147-6d2ff665a6a0?q=80&w=2071&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+        .card-animate {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-animate:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .hero-overlay {
+            background: linear-gradient(0deg, rgba(7, 30, 39, 0.7) 0%, rgba(7, 30, 39, 0.4) 100%);
+        }
+        .fade-in {
+            animation: fadeIn 1s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- Navigation -->
+<header class="bg-white/95 backdrop-blur-md sticky top-0 z-50 border-b border-slate-100 shadow-sm shadow-green-900/5">
+<div class="max-w-7xl mx-auto flex items-center justify-between px-8 py-4">
+<div class="flex items-center gap-3">
+<img class="h-10 w-auto flex-shrink-0" src="assets/image.png" alt="Prime Agrisol Logo">
+<span class="text-2xl font-bold text-green-800 tracking-tight font-h2">Prime Agrisol</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md" href="home.html">Home</a>
+<a class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md" href="about_us.html">About Us</a>
+<div class="relative group">
+<a href="services.html" class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md flex items-center gap-1">
+  Services 
+  <span class="material-symbols-outlined text-sm">expand_more</span>
+</a>
+<!-- Dropdown Services -->
+<div class="absolute top-full left-0 w-64 bg-white shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 border border-slate-100 z-50">
+<div class="p-2 flex flex-col">
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="irrigation_services.html">Irrigation Design &amp; Installation</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="landscape_services.html">Landscape Design &amp; Installation</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="solar_services.html">Smart Solar Solutions</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="design_consultancy_services.html">Design Consultancy</a>
+</div>
+</div>
+</div>
+<div class="relative group">
+<a href="products.html" class="text-green-700 font-semibold border-b-2 border-green-700 pb-1 font-body-md flex items-center gap-1">
+  Products 
+  <span class="material-symbols-outlined text-sm">expand_more</span>
+</a>
+<!-- Dropdown Products -->
+<div class="absolute top-full left-0 w-64 bg-white shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 border border-slate-100 z-50">
+<div class="p-2 flex flex-col">
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="irrigation_kits_products.html">Irrigation Kits</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="drip_accessories_products.html">Drip Irrigation Accessories</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="sprinkler_lawn_products.html">Sprinkler &amp; Lawn Irrigation</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="filtration_fertigation_products.html">Filteration &amp; Fertigation</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="valves_monitoring_products.html">Valves &amp; Monitoring</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="automation_controllers_products.html">Automation &amp; Controllers</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="landscape_products.html">Landscape &amp; Garden Products</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="pumps_products.html">Pumps</a>
+</div>
+</div>
+</div>
+<a class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md" href="blog.html">Blog</a>
+<a class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md" href="faqs.html">FAQ</a>
+</nav>
+<div class="flex items-center gap-6">
+<a class="bg-primary text-white px-6 py-2 rounded-full font-bold transition-all hover:bg-primary-container hidden md:block" href="contact_us.html">Contact</a>
+<button class="p-2 md:hidden" onclick="document.getElementById('nav-drawer').classList.toggle('translate-x-full')">
+<span class="material-symbols-outlined text-slate-800">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Mobile Drawer -->
+<div class="fixed inset-0 z-[60] bg-white translate-x-full transition-transform duration-300 md:hidden overflow-y-auto" id="nav-drawer">
+<div class="p-8">
+<div class="flex justify-between items-center mb-10">
+<span class="text-2xl font-bold text-green-800 font-h2">Menu</span>
+<button onclick="document.getElementById('nav-drawer').classList.add('translate-x-full')">
+<span class="material-symbols-outlined text-slate-800">close</span>
+</button>
+</div>
+<nav class="flex flex-col gap-6 text-lg font-medium">
+<a class="text-slate-600" href="home.html">Home</a>
+<a class="text-slate-600" href="about_us.html">About Us</a>
+<a class="text-slate-600" href="services.html">Services</a>
+<a class="text-green-700" href="products.html">Products</a>
+<a class="text-slate-600" href="blog.html">Blog</a>
+<a class="text-slate-600" href="contact_us.html">Contact</a>
+</nav>
+</div>
+</div>
+<main>
+<!-- Hero Section -->
+<section class="hero-gradient h-[530px] flex items-center justify-center text-center px-4" data-alt="wide shot of a lush green golf course lawn with industrial sprinklers creating a fine mist at sunset with golden light flares">
+<div class="max-w-4xl">
+<p class="text-secondary-fixed font-subheading uppercase tracking-widest mb-4">Precision Water Management</p>
+<h1 class="font-h1 text-h1 text-white mb-6">Sprinkler &amp; Lawn Irrigation</h1>
+<p class="text-white/90 text-body-lg max-w-2xl mx-auto mb-8">Engineering sustainable landscapes through advanced hydraulic systems and intelligent water distribution technologies.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-primary-container text-white px-8 py-4 rounded-xl font-semibold text-lg hover:translate-y-[-4px] transition-all shadow-xl">Get a Consultation</button>
+<button class="border-2 border-white text-white px-8 py-4 rounded-xl font-semibold text-lg hover:bg-white/10 transition-all">Technical Specs</button>
+</div>
+</div>
+</section>
+<!-- Product Grid Section -->
+<section class="py-section-padding px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col items-center mb-16 text-center">
+<span class="text-tertiary font-label-caps mb-2">PRODUCT LINEUP</span>
+<h2 class="font-h2 text-h2 text-on-surface mb-4">High-Performance Irrigation Systems</h2>
+<div class="w-20 h-1 bg-primary-container rounded-full"></div>
+</div>
+<!-- Bento-style Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Card 1: Rain Gun -->
+<div class="group bg-white rounded-xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+<div class="h-64 overflow-hidden">
+<img alt="Rain Gun" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="High-volume industrial rain gun sprinkler spraying a powerful jet of water across a large agricultural field under clear sky." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5qamyVLXVkPTgFqqW6z2TSBvyBAPiruqHt7_EBhCXpk5O8y3MlIfotzPi-t_4P3Jp0LWGhhVp6SJvGtZnHgfalN01c3MjAD3X2Qo5lYqDlj99Jnb0MWoel_de-UIF8d5SirjxaLfHFa23UyVakdyrJKImBBzMU_Dp6eDrH0HioBAZq7Bm-RCyIDSqJHchJZBq151taZpomhTIB1ty-Y_3K0cLgXmMBiirmVkUFd98fLuEWleiD9P_0Yg6ic9hu8a8bhDq8QLfNbrw"/>
+</div>
+<div class="p-8">
+<span class="text-tertiary font-label-caps text-xs">LARGE SCALE</span>
+<h3 class="font-h2 text-2xl text-on-surface mt-2 mb-4">Rain Gun</h3>
+<p class="text-on-surface-variant font-body-md mb-6">Industrial-grade high-volume sprayers designed for large agricultural tracts. Technical Specs: Coverage up to 60m radius, operating pressure 2-6 bar, flow rates up to 50,000 LPH. Ideal for dust suppression in mining operations.</p>
+</div>
+</div>
+<!-- Card 2: Lawn Sprinklers -->
+<div class="group bg-white rounded-xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+<div class="h-64 overflow-hidden">
+<img alt="Lawn Sprinklers" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Automatic pop-up lawn sprinkler system watering a perfectly manicured residential green lawn during sunrise." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCG_GUQzYvsBmuhvxHPcrrnYHg2mjcNKLb-NjB7mGeMljIfAnxh10O2xVtVnqQzFb65281upzi9mPV5svjyRSAHaIaQXT6nl_Ab_cQXnKIJBD_b5Kjo997Hd5e-tdRZw1z8EgZpxuObBBpKnoKm_zqAsHOqjsQp4Nfe6C63OrbMzrqMaioSv1ATNVaNN19L6najgoVfgGgTLYJgPpf10ZPqFUsOjOfPfFh3H_18POhZdx8sY0qeVX3SkJcAO-LIYs1MY4MsJqNRCo9m"/>
+</div>
+<div class="p-8">
+<span class="text-secondary font-label-caps text-xs">ESTATE &amp; TURF</span>
+<h3 class="font-h2 text-2xl text-on-surface mt-2 mb-4">Lawn Sprinklers</h3>
+<p class="text-on-surface-variant font-body-md mb-6">Sub-surface pop-up systems for luxury landscapes and golf courses. Technical Specs: 4-12 inch pop-up height, 3-15m coverage radius, UV-resistant polymer construction with stainless steel retraction springs.</p>
+</div>
+</div>
+<!-- Card 3: Fogger/Mister -->
+<div class="group bg-white rounded-xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+<div class="h-64 overflow-hidden">
+<img alt="Fogger/Mister" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Overhead misting system in a commercial greenhouse creating a fine fog to regulate humidity for tropical plants." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDA_KnbC8C9mvmbw1m7psZQV7PwdXM3dRHoprRDvTA86BinYjrldMxGib6AdBCRRO625LKZI1kEB1y-tIKeFzDVy6XcvhXC04BGNB6VDTC3exk6ZTXh9t42wMLN50fsyI_sO6_MB0Pze6Wls27ET-SpbiwT9FYYsF62sZDXQ7hUc9vvGG62Mn5GnsBNXN0jrUwQswRvAk_RZfovm6C3AKF7Qk9jAZHUL9JxzcJgLOG79QPwRGayO8QGXo4Sqzud2-B7t07GrqICoBEm"/>
+</div>
+<div class="p-8">
+<span class="text-tertiary font-label-caps text-xs">CLIMATE CONTROL</span>
+<h3 class="font-h2 text-2xl text-on-surface mt-2 mb-4">Fogger/Mister</h3>
+<p class="text-on-surface-variant font-body-md mb-6">High-precision climate regulation for greenhouses and livestock. Technical Specs: 5-20 micron particle size, 50-70 bar operating pressure, anti-drip 0.1-0.5mm precision nozzles.</p>
+</div>
+</div>
+<!-- Card 4: Impact/Micro Sprinklers -->
+<div class="group bg-white rounded-xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+<div class="h-64 overflow-hidden">
+<img alt="Impact Sprinklers" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Close-up of a professional-grade brass impact sprinkler head rotating and spraying water in a sunny orchard." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbS9xbjOO_f2Bit232kNr7tiFc1YSKjZzJarUtpa-gmqdJOjd8Wpwjv7oNIvxzg8gHl-cY1amYfwxB7603N_PdjDQa66uYj9aP_dJXzRU0eF_VwzOL8X2yhS7yY8_OAjydPyVM1M4va2gAxQCESOjTF0H97fHGqyn2hdOFHOHGMhPuIBDapeUsvjGP9yepf0Px9o69UdEW4plS7HZgTbpjJVTgPsXeJ0HqerNRyfpH6CERawPl0V8cb1n7Xj0ffqiaEbfcpzsXnnpu"/>
+</div>
+<div class="p-8">
+<span class="text-secondary font-label-caps text-xs">PRECISION AG</span>
+<h3 class="font-h2 text-2xl text-on-surface mt-2 mb-4">Impact/Micro Sprinklers</h3>
+<p class="text-on-surface-variant font-body-md mb-6">Durable brass and polymer sprinklers for orchard irrigation. Technical Specs: Adjustable 360° spray pattern, 30-150 LPH flow rate, specialized for low-flow micro-climates.</p>
+</div>
+</div>
+<!-- Card 5: Portable Sprinkler Stands -->
+<div class="group bg-white rounded-xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+<div class="h-64 overflow-hidden">
+<img alt="Portable Stands" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Heavy-duty portable aluminum tripod irrigation stand positioned in a field, ready for deployment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5fY3P-cxHh7ZuRFQ3WuIv5LrL6fmEH-Ag3L0YosrrlHCTG8hq41h3tH0HB5pkKKTPflFBwiUoM0ucQlK_NtD9oCqLEG9w5Je6ZW7fXcmGX2oYMhgwMyZMh320bOq6wn-NfctP6EQSrDGV2RByqHv62PtdbqyMCEMM7cQrlr19QAZ8oCsF2GBaiq8Pp583O15ZPEi_-JQfRwjJpqGWvNkrpztA64O36uOd7wrBWSWGCVIh5UZIlIMLCMT7URoRi4QvCAWj0UND8dMJ"/>
+</div>
+<div class="p-8">
+<span class="text-tertiary font-label-caps text-xs">VERSATILE</span>
+<h3 class="font-h2 text-2xl text-on-surface mt-2 mb-4">Portable Sprinkler Stands</h3>
+<p class="text-on-surface-variant font-body-md mb-6">Modular, easy-to-deploy stands for temporary needs. Technical Specs: Telescopic height adjustment (1.2-2.5m), 1.5-3 inch inlet sizes, heavy-duty aluminum tripod for extreme stability.</p>
+</div>
+</div>
+<!-- Card 6: Solar Panel Cleaner Sprinkler -->
+<div class="group bg-white rounded-xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+<div class="h-64 overflow-hidden">
+<img alt="Solar Panel Cleaner" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Automated water sprinkler cleaning system integrated into a large-scale solar farm array to maintain panel efficiency." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAP6Ayxd0lCz8lNka1e0hErHIJGScOwkMzqIFZRqnWJqJsGRhdOm7_YLDFyF1My9akl3cFqhVWJ9pi5V3QAykLzpfRWBkNmNnTIkOwUmg3Ur_dQi5yL_I7sR7rEibf_523oPJR_-k8_CS2z5tuC-oeUM1ew9y9U7hUVwDxEZhxZn70awu4KbnZB0JSN_TidzfGWjknPqpu8MYeRqNMUjuDTjgWMyA-_7uRrADdifQHDQVjQ5UrnlcdLlvnqzS_HJiAhG7IYQhTf1eCz"/>
+</div>
+<div class="p-8">
+<span class="text-secondary font-label-caps text-xs">RENEWABLES</span>
+<h3 class="font-h2 text-2xl text-on-surface mt-2 mb-4">Solar Panel Cleaner Sprinkler</h3>
+<p class="text-on-surface-variant font-body-md mb-6">Automated cleaning systems for photovoltaic arrays. Technical Specs: Integrated smart scheduling, water reclamation compatible, non-abrasive high-pressure nozzles designed for peak efficiency maintenance.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="bg-primary-container text-on-primary py-20 px-8">
+<div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+<div class="text-center md:text-left">
+<h2 class="text-3xl font-h2 mb-2">Need a custom irrigation layout?</h2>
+<p class="text-primary-fixed-dim text-lg">Our engineers provide full hydraulic mapping and site audits.</p>
+</div>
+<button class="bg-white text-primary font-bold px-10 py-4 rounded-xl hover:bg-opacity-90 transition-all shadow-lg whitespace-nowrap">Schedule Audit</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 border-t border-slate-200">
+<div class="max-w-7xl mx-auto px-8 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="col-span-1 md:col-span-1">
+<span class="text-xl font-bold text-green-800 mb-4 block font-h2">Prime Agrisol</span>
+<p class="text-slate-500 text-sm leading-relaxed font-body-md">
+                Leading Pakistan's transition to precision irrigation through advanced engineering and sustainable resource management.
+            </p>
+<div class="flex gap-4 mt-6">
+<span class="material-symbols-outlined text-green-700 cursor-pointer" data-icon="facebook">social_leaderboard</span>
+<span class="material-symbols-outlined text-green-700 cursor-pointer" data-icon="language">language</span>
+<span class="material-symbols-outlined text-green-700 cursor-pointer" data-icon="share">share</span>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-on-surface mb-6 font-subheading">Navigation</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="#">Home</a></li>
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="#">About Us</a></li>
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="#">Services</a></li>
+<li><a class="text-green-700 underline font-body-md" href="#">Products</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-on-surface mb-6 font-subheading">Kits</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="#">Drip Systems</a></li>
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="#">Mist Nozzles</a></li>
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="#">Rain Guns</a></li>
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="#">Controllers</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-on-surface mb-6 font-subheading">Contact Info</h4>
+<ul class="space-y-4">
+<li class="flex items-start gap-3 text-slate-500 font-body-md">
+<span class="material-symbols-outlined text-green-700" data-icon="location_on">location_on</span>
+<span>Plot 45-C, Phase II Ext, DHA, Karachi, Pakistan</span>
+</li>
+<li class="flex items-center gap-3 text-slate-500 font-body-md">
+<span class="material-symbols-outlined text-green-700" data-icon="call">call</span>
+<span>+92 21 3500 0000</span>
+</li>
+<li class="flex items-center gap-3 text-slate-500 font-body-md">
+<span class="material-symbols-outlined text-green-700" data-icon="mail">mail</span>
+<span>info@primeagrisol.com</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 py-6 border-t border-slate-200">
+<div class="flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-slate-500 text-sm font-body-md">© 2024 Prime Agrisol. Precision Irrigation &amp; Resource Management.</p>
+<div class="flex gap-6 text-sm text-slate-400">
+<a class="hover:text-green-700 transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-green-700 transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+    // Simple intersection observer for animations
+    const observerOptions = {
+        threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('fade-in');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+</body></html>

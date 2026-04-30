@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pumps | Prime Agrisol Engineering</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#3f001c",
+                        "on-secondary-fixed-variant": "#004a78",
+                        "secondary-fixed-dim": "#99cbff",
+                        "primary-fixed": "#a3f69c",
+                        "background": "#f3faff",
+                        "primary": "#0d631b",
+                        "tertiary-container": "#b14b6f",
+                        "on-primary-container": "#cbffc2",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed-variant": "#7f2448",
+                        "on-error": "#ffffff",
+                        "surface-container": "#dbf1fe",
+                        "surface-variant": "#cfe6f2",
+                        "surface": "#f3faff",
+                        "surface-dim": "#c7dde9",
+                        "surface-container-highest": "#cfe6f2",
+                        "on-background": "#071e27",
+                        "on-primary-fixed": "#002204",
+                        "inverse-on-surface": "#dff4ff",
+                        "tertiary": "#923357",
+                        "surface-container-low": "#e6f6ff",
+                        "secondary-fixed": "#cfe5ff",
+                        "on-secondary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-tertiary": "#ffffff",
+                        "on-surface": "#071e27",
+                        "inverse-primary": "#88d982",
+                        "surface-tint": "#1b6d24",
+                        "tertiary-fixed-dim": "#ffb1c7",
+                        "secondary-container": "#62b4fe",
+                        "outline": "#707a6c",
+                        "surface-container-high": "#d5ecf8",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed": "#001d34",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#1e333c",
+                        "on-primary-fixed-variant": "#005312",
+                        "secondary": "#00629e",
+                        "tertiary-fixed": "#ffd9e2",
+                        "on-surface-variant": "#40493d",
+                        "primary-fixed-dim": "#88d982",
+                        "on-secondary-container": "#004470",
+                        "outline-variant": "#bfcaba",
+                        "primary-container": "#2e7d32",
+                        "on-tertiary-container": "#ffedf0",
+                        "surface-bright": "#f3faff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "margin-desktop": "48px",
+                        "unit": "8px",
+                        "section-padding": "80px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "h2": ["Work Sans"],
+                        "body-lg": ["Inter"],
+                        "subheading": ["Work Sans"],
+                        "body-md": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "h1": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "h2": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "subheading": ["18px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-gradient {
+            background: linear-gradient(rgba(7, 30, 39, 0.6), rgba(7, 30, 39, 0.6));
+        }
+        @keyframes fade-in-up {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in-up {
+            animation: fade-in-up 0.6s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- Navigation -->
+<header class="bg-white/95 backdrop-blur-md sticky top-0 z-50 border-b border-slate-100 shadow-sm shadow-green-900/5">
+<div class="max-w-7xl mx-auto flex items-center justify-between px-8 py-4">
+<div class="flex items-center gap-3">
+<img class="h-10 w-auto flex-shrink-0" src="assets/image.png" alt="Prime Agrisol Logo">
+<span class="text-2xl font-bold text-green-800 tracking-tight font-h2">Prime Agrisol</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md" href="home.html">Home</a>
+<a class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md" href="about_us.html">About Us</a>
+<div class="relative group">
+<a href="services.html" class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md flex items-center gap-1">
+  Services 
+  <span class="material-symbols-outlined text-sm">expand_more</span>
+</a>
+<!-- Dropdown Services -->
+<div class="absolute top-full left-0 w-64 bg-white shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 border border-slate-100 z-50">
+<div class="p-2 flex flex-col">
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="irrigation_services.html">Irrigation Design &amp; Installation</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="landscape_services.html">Landscape Design &amp; Installation</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="solar_services.html">Smart Solar Solutions</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="design_consultancy_services.html">Design Consultancy</a>
+</div>
+</div>
+</div>
+<div class="relative group">
+<a href="products.html" class="text-green-700 font-semibold border-b-2 border-green-700 pb-1 font-body-md flex items-center gap-1">
+  Products 
+  <span class="material-symbols-outlined text-sm">expand_more</span>
+</a>
+<!-- Dropdown Products -->
+<div class="absolute top-full left-0 w-64 bg-white shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 border border-slate-100 z-50">
+<div class="p-2 flex flex-col">
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="irrigation_kits_products.html">Irrigation Kits</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="drip_accessories_products.html">Drip Irrigation Accessories</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="sprinkler_lawn_products.html">Sprinkler &amp; Lawn Irrigation</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="filtration_fertigation_products.html">Filteration &amp; Fertigation</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="valves_monitoring_products.html">Valves &amp; Monitoring</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="automation_controllers_products.html">Automation &amp; Controllers</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="landscape_products.html">Landscape &amp; Garden Products</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="pumps_products.html">Pumps</a>
+</div>
+</div>
+</div>
+<a class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md" href="blog.html">Blog</a>
+<a class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md" href="faqs.html">FAQ</a>
+</nav>
+<div class="flex items-center gap-6">
+<a class="bg-primary text-white px-6 py-2 rounded-full font-bold transition-all hover:bg-primary-container hidden md:block" href="contact_us.html">Contact</a>
+<button class="p-2 md:hidden" onclick="document.getElementById('nav-drawer').classList.toggle('translate-x-full')">
+<span class="material-symbols-outlined text-slate-800">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Mobile Drawer -->
+<div class="fixed inset-0 z-[60] bg-white translate-x-full transition-transform duration-300 md:hidden overflow-y-auto" id="nav-drawer">
+<div class="p-8">
+<div class="flex justify-between items-center mb-10">
+<span class="text-2xl font-bold text-green-800 font-h2">Menu</span>
+<button onclick="document.getElementById('nav-drawer').classList.add('translate-x-full')">
+<span class="material-symbols-outlined text-slate-800">close</span>
+</button>
+</div>
+<nav class="flex flex-col gap-6 text-lg font-medium">
+<a class="text-slate-600" href="home.html">Home</a>
+<a class="text-slate-600" href="about_us.html">About Us</a>
+<a class="text-slate-600" href="services.html">Services</a>
+<a class="text-green-700" href="products.html">Products</a>
+<a class="text-slate-600" href="blog.html">Blog</a>
+<a class="text-slate-600" href="contact_us.html">Contact</a>
+</nav>
+</div>
+</div>
+<!-- Hero Section -->
+<section class="relative h-[618px] flex items-center justify-center text-center px-6 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Professional irrigation pump system background" class="w-full h-full object-cover" data-alt="A high-end professional irrigation pump system installed on a pristine concrete platform at a modern agricultural facility. The lighting is bright and industrial, emphasizing the metallic textures of the pipes and the high-tech pressure gauges. In the background, lush green fields stretch towards a clear blue horizon, symbolizing the marriage of engineering and nature." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0sZ2nCZnw9xh-MVddGYvkT1uaMM587mPZ4KBNZROH9DJcVYKauROhjLkw6jBeASgVpPz9st1er8GCeNeBBwwjutS-eBbX8cMect4IP04eGJCiKHd3kOhQlLwZddRwdF9QzG_AS3IgD7xxmY5g3ttVb-j9zH6AmIHTiK-C9x6R0Tds-vjdp7yb_A3iQVeJakWf0-DaW5rtP_NQWFiUj_Lss9BLGxZpf_xjSeNYKATL1U4ehtFzfc1BeIeGyTPLpMU2hBRbJ8P5qsJF"/>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 max-w-4xl mx-auto space-y-6 animate-fade-in-up">
+<h1 class="font-h1 text-h1 text-white">Pumps</h1>
+<p class="font-subheading text-subheading text-primary-fixed uppercase tracking-[0.2em]">HEALTHY LAWN • EFFICIENT WATERING • EASY INSTALLATION</p>
+<p class="font-body-lg text-body-lg text-slate-200 max-w-2xl mx-auto">
+            Complete irrigation and watering solutions for Pakistan homes, villas, parks, and landscape projects.
+        </p>
+</div>
+</section>
+<!-- Intro Paragraph Section -->
+<section class="py-section-padding px-margin-mobile md:px-margin-desktop bg-white">
+<div class="max-w-4xl mx-auto text-center animate-fade-in-up" style="animation-delay: 0.2s;">
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+            We provide practical landscape and garden products designed to support watering, planting, outdoor maintenance, and decorative landscaping. From irrigation tools and grow bags to lighting and hardscape materials, our products help create efficient, attractive, and easy-to-maintain outdoor spaces.
+        </p>
+<div class="mt-12 w-24 h-1 bg-primary mx-auto opacity-20 rounded-full"></div>
+</div>
+</section>
+<!-- Why Choose Our Product -->
+<section class="py-section-padding px-margin-mobile md:px-margin-desktop bg-surface">
+<div class="max-w-7xl mx-auto">
+<h2 class="font-h2 text-h2 text-center mb-16">Why Choose Our Product</h2>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="flex flex-col items-center text-center p-6 bg-white rounded-xl shadow-sm hover:shadow-md transition-all">
+<span class="material-symbols-outlined text-primary text-4xl mb-4" data-icon="grid_view">grid_view</span>
+<h3 class="font-bold text-lg mb-2">Wide Coverage</h3>
+<p class="text-on-surface-variant text-sm">Designed for expansive landscape and agricultural areas.</p>
+</div>
+<div class="flex flex-col items-center text-center p-6 bg-white rounded-xl shadow-sm hover:shadow-md transition-all">
+<span class="material-symbols-outlined text-primary text-4xl mb-4" data-icon="opacity">opacity</span>
+<h3 class="font-bold text-lg mb-2">Water Saving</h3>
+<p class="text-on-surface-variant text-sm">Engineered for maximum efficiency and resource conservation.</p>
+</div>
+<div class="flex flex-col items-center text-center p-6 bg-white rounded-xl shadow-sm hover:shadow-md transition-all">
+<span class="material-symbols-outlined text-primary text-4xl mb-4" data-icon="build">build</span>
+<h3 class="font-bold text-lg mb-2">Easy Install</h3>
+<p class="text-on-surface-variant text-sm">Simplified installation process for quick implementation.</p>
+</div>
+<div class="flex flex-col items-center text-center p-6 bg-white rounded-xl shadow-sm hover:shadow-md transition-all">
+<span class="material-symbols-outlined text-primary text-4xl mb-4" data-icon="verified">verified</span>
+<h3 class="font-bold text-lg mb-2">Durable</h3>
+<p class="text-on-surface-variant text-sm">Built with high-grade materials for long-lasting performance.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Products Grid -->
+<section class="py-section-padding px-margin-mobile md:px-margin-desktop bg-slate-50">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-6 gap-gutter">
+<!-- Surface Pumps -->
+<div class="group bg-white rounded-lg overflow-hidden border border-slate-100 shadow-[0_4px_20px_rgba(46,125,50,0.05)] hover:-translate-y-2 transition-all duration-300 md:col-span-2">
+<div class="aspect-[4/3] overflow-hidden">
+<img alt="Surface Pump" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqRyplmycKFHVbGTlZpYsjTWJe0OfAURGw1NoWduHaXJT5XSbqiLwaQ64L0gTVzJywepszDfGRL6JSMP3zDV7bW-xEHymEEu_cc3kjDTbpjEXWonwswWP0ZtTcmNkL6ZZBpu8sQ8uVoEGGSLhzY86yi33U6SYEAebYoaWLEnyYO78ktTjUinHC0Jv5dED-vmAR5n_LlEPZnXUz2bR5IQk9KcoJrVlUscU2NMRYtHOIfzrtC1mqO86d_10hiBbnxg1VXAuxPfnpseiS"/>
+</div>
+<div class="p-6 space-y-3">
+<span class="text-label-caps font-label-caps text-tertiary-container tracking-widest uppercase">Precision Series</span>
+<h3 class="font-h2 text-h2 !text-lg text-on-surface">Surface Pumps</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm line-clamp-3">Reliable water pumps designed for irrigation and landscape applications.</p>
+<div class="pt-4 border-t border-slate-100">
+<p class="text-[10px] font-bold text-slate-400 uppercase tracking-tighter">Best For</p>
+<p class="text-xs font-semibold text-primary">Farms, landscapes, irrigation systems.</p>
+</div>
+</div>
+</div>
+<!-- Booster Pumps -->
+<div class="group bg-white rounded-lg overflow-hidden border border-slate-100 shadow-[0_4px_20px_rgba(46,125,50,0.05)] hover:-translate-y-2 transition-all duration-300 md:col-span-2">
+<div class="aspect-[4/3] overflow-hidden">
+<img alt="Booster Pump" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZKOiey_kAc3TT4eb4m29EATb81P7Xh8IVAWu7M0omrtNbe81nYWLk5rkmF21u95XvWkr5uIJF5VcDPhJuYhTyakno50alvLKF3pfuwrCkpZKd00t5biDIKcBwIWgFEdcV2LiYQCOnnattsdRknKHTJ0c2fc-BoyY-_WM-YjSoRQukq7sfcNN7l_RkwczPgJIoOuOPEeOjUYd_VI7N8BOC6ZMRWpSLcCIAWKxbzU3qCVaF8CVthwV3HNY3cObx8vJtaGcVpe1TKbXu"/>
+</div>
+<div class="p-6 space-y-3">
+<span class="text-label-caps font-label-caps text-tertiary-container tracking-widest uppercase">Pressure Max</span>
+<h3 class="font-h2 text-h2 !text-lg text-on-surface">Booster Pumps</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm line-clamp-3">Reliable water pumps designed for irrigation and landscape applications.</p>
+<div class="pt-4 border-t border-slate-100">
+<p class="text-[10px] font-bold text-slate-400 uppercase tracking-tighter">Best For</p>
+<p class="text-xs font-semibold text-primary">Farms, landscapes, irrigation systems.</p>
+</div>
+</div>
+</div>
+<!-- Irrigation Pumps -->
+<div class="group bg-white rounded-lg overflow-hidden border border-slate-100 shadow-[0_4px_20px_rgba(46,125,50,0.05)] hover:-translate-y-2 transition-all duration-300 md:col-span-2">
+<div class="aspect-[4/3] overflow-hidden">
+<img alt="Irrigation Pump" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFHG7tIuJ76p4Neh4sY6yHbOHlJ027SOzPUtjak8_nS07EZVgiihaAMOQkLGUeOSKPk2sYyonBW2HQIL1ZRBS3H-Ufy4zTWLEiX88xWlY3rTPz6ua08KEloPmcFwziaIvJN5MuORffOU9Bs-hsJSb-Gu1hy6MlaQkgznwqbITBDO9bu7pQj_fWhVztq4tbePZUV7kv1xkUOw56QVJpRKqiq6B2i_eJEq3Nx5VFdJ9-sTEirKJvgT_q8-LIziUofEdwYt2gIhkYymY8"/>
+</div>
+<div class="p-6 space-y-3">
+<span class="text-label-caps font-label-caps text-tertiary-container tracking-widest uppercase">Agri-Core</span>
+<h3 class="font-h2 text-h2 !text-lg text-on-surface">Irrigation Pumps</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm line-clamp-3">Reliable water pumps designed for irrigation and landscape applications.</p>
+<div class="pt-4 border-t border-slate-100">
+<p class="text-[10px] font-bold text-slate-400 uppercase tracking-tighter">Best For</p>
+<p class="text-xs font-semibold text-primary">Farms, landscapes, irrigation systems.</p>
+</div>
+</div>
+</div>
+<!-- Water Transfer Pumps -->
+<div class="group bg-white rounded-lg overflow-hidden border border-slate-100 shadow-[0_4px_20px_rgba(46,125,50,0.05)] hover:-translate-y-2 transition-all duration-300 md:col-span-2 md:col-start-2">
+<div class="aspect-[4/3] overflow-hidden">
+<img alt="Water Transfer Pump" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAm9pNawXknEgtsywVmMjLmLTpZVTPS2ejuYo_E0YgHBQf8YNKIQT6UuTZFo4-M3hpqpgU_8K9BC5AEDGQ_ZorUn8ABgyjaChmU3vJUjRlG0TD3Jf7cN9I9xd0boeIhMfKhBoGiVnap_KKSCtbZ72auIAYb3vEHCnYuvBWy45m6Bl1SpoPuDwSn_R9Iam6Q_blSk04hxn21WnJeL_CC4zehxY50LAah_8de1D81vlBekOmtWe_uefSAmttPQnT6BWTTSASJoNNGBmFt"/>
+</div>
+<div class="p-6 space-y-3">
+<span class="text-label-caps font-label-caps text-tertiary-container tracking-widest uppercase">Flow-Master</span>
+<h3 class="font-h2 text-h2 !text-lg text-on-surface">Water Transfer</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm line-clamp-3">Reliable water pumps designed for irrigation and landscape applications.</p>
+<div class="pt-4 border-t border-slate-100">
+<p class="text-[10px] font-bold text-slate-400 uppercase tracking-tighter">Best For</p>
+<p class="text-xs font-semibold text-primary">Farms, landscapes, irrigation systems.</p>
+</div>
+</div>
+</div>
+<!-- Submersible Pumps -->
+<div class="group bg-white rounded-lg overflow-hidden border border-slate-100 shadow-[0_4px_20px_rgba(46,125,50,0.05)] hover:-translate-y-2 transition-all duration-300 md:col-span-2">
+<div class="aspect-[4/3] overflow-hidden">
+<img alt="Submersible Pump" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAm52VSWUDDL2OIsA3vPE7Ct32CY7RTkj-dNNOkAxTZmAVYUf4fHmgehxhkv2oaG-sGbBSoaNSelFqXl_S0d97-uAQtaqI5hLyKCtExsxiOFvmDbQJuw4dYYeb1Ejm3KmXd1riFkDkYOsmQViJzuxbY6NNxbTgwMIP5UK0gJxjUbk1PlTIlPNECNPWWKRn8mEFnY_EauLhz-FB8a4-HMMJzCOcB0K2vf__RYr4HINT6s4mUFhRWmw6v4C23ZeLVPDjVnqvm-rvCj3sr"/>
+</div>
+<div class="p-6 space-y-3"><span class="text-label-caps font-label-caps text-tertiary-container tracking-widest uppercase">Deep-Well</span>
+<h3 class="font-h2 text-h2 !text-lg text-on-surface">Submersible Pumps</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm line-clamp-3">Reliable water pumps designed for irrigation and landscape applications.</p>
+<div class="pt-4 border-t border-slate-100">
+<p class="text-[10px] font-bold text-slate-400 uppercase tracking-tighter">Best For</p>
+<p class="text-xs font-semibold text-primary">Deep wells, residential water supply.</p>
+</div></div>
+</div>
+</div>
+</div>
+</section>
+<!-- How To Choose Section -->
+<section class="py-section-padding px-margin-mobile md:px-margin-desktop bg-white">
+<div class="max-w-7xl mx-auto">
+<h2 class="font-h2 text-h2 text-center mb-16">How to Choose Your Pump</h2>
+<div class="grid grid-cols-1 md:grid-cols-5 gap-8">
+<div class="p-6 border border-slate-100 rounded-xl bg-slate-50 text-center flex flex-col items-center">
+<span class="w-12 h-12 rounded-full bg-primary/10 text-primary flex items-center justify-center font-bold text-xl mb-4">1</span>
+<h4 class="font-bold mb-2">Area Size</h4>
+<p class="text-sm text-on-surface-variant">Measure the total acreage or square footage to be watered.</p>
+</div>
+<div class="p-6 border border-slate-100 rounded-xl bg-slate-50 text-center flex flex-col items-center">
+<span class="w-12 h-12 rounded-full bg-primary/10 text-primary flex items-center justify-center font-bold text-xl mb-4">2</span>
+<h4 class="font-bold mb-2">Target</h4>
+<p class="text-sm text-on-surface-variant">Identify exactly what you need to irrigate (lawn, trees, crops).</p>
+</div>
+<div class="p-6 border border-slate-100 rounded-xl bg-slate-50 text-center flex flex-col items-center">
+<span class="w-12 h-12 rounded-full bg-primary/10 text-primary flex items-center justify-center font-bold text-xl mb-4">3</span>
+<h4 class="font-bold mb-2">Water Source</h4>
+<p class="text-sm text-on-surface-variant">Determine if water comes from a well, pond, or municipal line.</p>
+</div>
+<div class="p-6 border border-slate-100 rounded-xl bg-slate-50 text-center flex flex-col items-center">
+<span class="w-12 h-12 rounded-full bg-primary/10 text-primary flex items-center justify-center font-bold text-xl mb-4">4</span>
+<h4 class="font-bold mb-2">Crop Type</h4>
+<p class="text-sm text-on-surface-variant">Consider specific water needs of different plant and crop types.</p>
+</div>
+<div class="p-6 border border-slate-100 rounded-xl bg-slate-50 text-center flex flex-col items-center">
+<span class="w-12 h-12 rounded-full bg-primary/10 text-primary flex items-center justify-center font-bold text-xl mb-4">5</span>
+<h4 class="font-bold mb-2">Location</h4>
+<p class="text-sm text-on-surface-variant">Factor in elevation changes and pump placement distance.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Clients Trust Us -->
+<section class="py-section-padding px-margin-mobile md:px-margin-desktop bg-surface-container">
+<div class="max-w-7xl mx-auto">
+<h2 class="font-h2 text-h2 text-center mb-16">Why Clients Trust Us</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="flex gap-4 p-4">
+<span class="material-symbols-outlined text-primary text-3xl shrink-0" data-icon="engineering">engineering</span>
+<div>
+<h4 class="font-bold mb-1">Expert Engineering</h4>
+<p class="text-sm text-on-surface-variant">Over 20 years of experience in irrigation system design.</p>
+</div>
+</div>
+<div class="flex gap-4 p-4">
+<span class="material-symbols-outlined text-primary text-3xl shrink-0" data-icon="support_agent">support_agent</span>
+<div>
+<h4 class="font-bold mb-1">24/7 Support</h4>
+<p class="text-sm text-on-surface-variant">Dedicated technical assistance for all our installed systems.</p>
+</div>
+</div>
+<div class="flex gap-4 p-4">
+<span class="material-symbols-outlined text-primary text-3xl shrink-0" data-icon="high_quality">high_quality</span>
+<div>
+<h4 class="font-bold mb-1">Premium Quality</h4>
+<p class="text-sm text-on-surface-variant">We only supply products from globally recognized manufacturers.</p>
+</div>
+</div>
+<div class="flex gap-4 p-4">
+<span class="material-symbols-outlined text-primary text-3xl shrink-0" data-icon="eco">eco</span>
+<div>
+<h4 class="font-bold mb-1">Sustainability</h4>
+<p class="text-sm text-on-surface-variant">Focused on water conservation and energy-efficient solutions.</p>
+</div>
+</div>
+<div class="flex gap-4 p-4">
+<span class="material-symbols-outlined text-primary text-3xl shrink-0" data-icon="precision_manufacturing">precision_manufacturing</span>
+<div>
+<h4 class="font-bold mb-1">Custom Fabrication</h4>
+<p class="text-sm text-on-surface-variant">Tailored pump configurations for unique project requirements.</p>
+</div>
+</div>
+<div class="flex gap-4 p-4">
+<span class="material-symbols-outlined text-primary text-3xl shrink-0" data-icon="public">public</span>
+<div>
+<h4 class="font-bold mb-1">Global Standards</h4>
+<p class="text-sm text-on-surface-variant">All equipment meets or exceeds international safety standards.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-primary text-white text-center">
+<div class="max-w-4xl mx-auto space-y-10 animate-fade-in-up">
+<h2 class="font-h1 text-4xl md:text-5xl">Ready to Upgrade your Landscape?</h2>
+<p class="text-primary-fixed/80 text-lg max-w-2xl mx-auto">Get in touch with our engineering team today for a tailored irrigation solution that fits your specific needs.</p>
+<div class="flex flex-col md:flex-row gap-4 justify-center items-center">
+<button class="w-full md:w-auto bg-white text-primary px-8 py-4 rounded-full font-bold hover:bg-slate-100 transition-colors">Book a Consultation</button>
+<button class="w-full md:w-auto border-2 border-white/30 bg-white/10 text-white px-8 py-4 rounded-full font-bold hover:bg-white/20 transition-colors">Get a Free Quote</button>
+<button class="w-full md:w-auto flex items-center justify-center gap-2 bg-[#25D366] text-white px-8 py-4 rounded-full font-bold hover:brightness-110 transition-all shadow-lg">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+                WhatsApp Now
+            </button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-slate-50 border-t border-slate-200">
+<div class="max-w-7xl mx-auto px-8 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="col-span-1 md:col-span-1">
+<span class="text-xl font-bold text-green-800 mb-4 block font-h2">Prime Agrisol</span>
+<p class="text-slate-500 text-sm leading-relaxed font-body-md">
+                Leading Pakistan's transition to precision irrigation through advanced engineering and sustainable resource management.
+            </p>
+<div class="flex gap-4 mt-6">
+<span class="material-symbols-outlined text-green-700 cursor-pointer" data-icon="facebook">social_leaderboard</span>
+<span class="material-symbols-outlined text-green-700 cursor-pointer" data-icon="language">language</span>
+<span class="material-symbols-outlined text-green-700 cursor-pointer" data-icon="share">share</span>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-on-surface mb-6 font-subheading">Navigation</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="home.html">Home</a></li>
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="about_us.html">About Us</a></li>
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="services.html">Services</a></li>
+<li><a class="text-green-700 underline font-body-md" href="products.html">Products</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-on-surface mb-6 font-subheading">Kits</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="irrigation_kits_products.html">Drip Systems</a></li>
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="sprinkler_lawn_products.html">Mist Nozzles</a></li>
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="pumps_products.html">Pumps</a></li>
+<li><a class="text-slate-500 hover:text-green-600 transition-colors font-body-md" href="automation_controllers_products.html">Controllers</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-on-surface mb-6 font-subheading">Contact Info</h4>
+<ul class="space-y-4">
+<li class="flex items-start gap-3 text-slate-500 font-body-md">
+<span class="material-symbols-outlined text-green-700" data-icon="location_on">location_on</span>
+<span>Plot 45-C, Phase II Ext, DHA, Karachi, Pakistan</span>
+</li>
+<li class="flex items-center gap-3 text-slate-500 font-body-md">
+<span class="material-symbols-outlined text-green-700" data-icon="call">call</span>
+<span>+92 21 3500 0000</span>
+</li>
+<li class="flex items-center gap-3 text-slate-500 font-body-md">
+<span class="material-symbols-outlined text-green-700" data-icon="mail">mail</span>
+<span>info@primeagrisol.com</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 py-6 border-t border-slate-200">
+<div class="flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-slate-500 text-sm font-body-md">© 2024 Prime Agrisol. Precision Irrigation &amp; Resource Management.</p>
+<div class="flex gap-6 text-sm text-slate-400">
+<a class="hover:text-green-700 transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-green-700 transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+    // Simple intersection observer for animations
+    const observerOptions = {
+        threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('fade-in');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+</body></html>

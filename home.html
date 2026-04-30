@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Prime Agrisol | Precision Irrigation &amp; Resource Management</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Work+Sans:wght@600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#c7dde9",
+                        "tertiary-fixed": "#ffd9e2",
+                        "secondary-container": "#62b4fe",
+                        "on-surface-variant": "#40493d",
+                        "on-surface": "#071e27",
+                        "on-primary-container": "#cbffc2",
+                        "inverse-primary": "#88d982",
+                        "surface": "#f3faff",
+                        "on-primary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#ffedf0",
+                        "primary-fixed-dim": "#88d982",
+                        "secondary-fixed-dim": "#99cbff",
+                        "tertiary": "#923357",
+                        "on-tertiary-fixed": "#3f001c",
+                        "surface-container-highest": "#cfe6f2",
+                        "inverse-on-surface": "#dff4ff",
+                        "surface-bright": "#f3faff",
+                        "secondary": "#00629e",
+                        "primary-container": "#2e7d32",
+                        "secondary-fixed": "#cfe5ff",
+                        "outline-variant": "#bfcaba",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed-variant": "#7f2448",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#cfe6f2",
+                        "on-primary-fixed-variant": "#005312",
+                        "on-primary-fixed": "#002204",
+                        "surface-tint": "#1b6d24",
+                        "outline": "#707a6c",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#ffb1c7",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed-variant": "#004a78",
+                        "on-secondary-fixed": "#001d34",
+                        "inverse-surface": "#1e333c",
+                        "on-secondary-container": "#004470",
+                        "tertiary-container": "#b14b6f",
+                        "surface-container-low": "#e6f6ff",
+                        "background": "#f3faff",
+                        "on-background": "#071e27",
+                        "on-secondary": "#ffffff",
+                        "surface-container": "#dbf1fe",
+                        "primary-fixed": "#a3f69c",
+                        "surface-container-high": "#d5ecf8",
+                        "surface-container-lowest": "#ffffff",
+                        "primary": "#0d631b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "section-padding": "80px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "margin-desktop": "48px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "h2": ["Work Sans"],
+                        "subheading": ["Work Sans"],
+                        "body-md": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "h1": ["Work Sans"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "h2": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "subheading": ["18px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(12px);
+        }
+        .hero-gradient {
+            background: linear-gradient(rgba(7, 30, 39, 0.6), rgba(7, 30, 39, 0.4));
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- Top Utility Bar -->
+<div class="bg-inverse-surface text-surface-container-lowest py-2 px-8 hidden md:block">
+<div class="max-w-7xl mx-auto flex justify-between items-center font-label-caps text-[10px] tracking-widest uppercase">
+<div class="flex gap-6">
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span> Green Town, Lahore Pakistan</span>
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm" data-icon="call">call</span> +923075685174</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="schedule">schedule</span> Mon-Sat 9 to 6 pm
+            </div>
+</div>
+</div>
+<!-- Navigation -->
+<header class="bg-white/95 backdrop-blur-md sticky top-0 z-50 border-b border-slate-100 shadow-sm shadow-green-900/5">
+<div class="max-w-7xl mx-auto flex items-center justify-between px-8 py-4">
+<div class="flex items-center gap-3">
+<img class="h-10 w-auto flex-shrink-0" src="assets/image.png" alt="Prime Agrisol Logo">
+<span class="text-2xl font-bold text-green-800 tracking-tight font-h2">Prime Agrisol</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-green-700 font-semibold border-b-2 border-green-700 pb-1 font-body-md" href="home.html">Home</a>
+<a class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md" href="about_us.html">About Us</a>
+<div class="relative group">
+<a href="services.html" class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md flex items-center gap-1">
+  Services 
+  <span class="material-symbols-outlined text-sm">expand_more</span>
+</a>
+<!-- Dropdown Services -->
+<div class="absolute top-full left-0 w-64 bg-white shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 border border-slate-100 z-50">
+<div class="p-2 flex flex-col">
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="irrigation_services.html">Irrigation Design &amp; Installation</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="landscape_services.html">Landscape Design &amp; Installation</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="solar_services.html">Smart Solar Solutions</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="design_consultancy_services.html">Design Consultancy</a>
+</div>
+</div>
+</div>
+<div class="relative group">
+<a href="products.html" class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md flex items-center gap-1">
+  Products 
+  <span class="material-symbols-outlined text-sm">expand_more</span>
+</a>
+<!-- Dropdown Products -->
+<div class="absolute top-full left-0 w-64 bg-white shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 border border-slate-100 z-50">
+<div class="p-2 flex flex-col">
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="irrigation_kits_products.html">Irrigation Kits</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="drip_accessories_products.html">Drip Irrigation Accessories</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="sprinkler_lawn_products.html">Sprinkler &amp; Lawn Irrigation</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="filtration_fertigation_products.html">Filteration &amp; Fertigation</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="valves_monitoring_products.html">Valves &amp; Monitoring</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="automation_controllers_products.html">Automation &amp; Controllers</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="landscape_products.html">Landscape &amp; Garden Products</a>
+<a class="px-4 py-3 hover:bg-green-50 text-slate-700 text-sm" href="pumps_products.html">Pumps</a>
+</div>
+</div>
+</div>
+<a class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md" href="blog.html">Blog</a>
+<a class="text-slate-600 font-medium hover:text-green-600 transition-colors duration-300 font-body-md" href="faqs.html">FAQ</a>
+</nav>
+<div class="flex items-center gap-6">
+<a class="bg-primary text-white px-6 py-2 rounded-full font-bold transition-all hover:bg-primary-container hidden md:block" href="contact_us.html">Contact</a>
+<button class="p-2 md:hidden" onclick="document.getElementById('nav-drawer').classList.toggle('translate-x-full')">
+<span class="material-symbols-outlined text-slate-800">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Mobile Drawer -->
+<div class="fixed inset-0 z-[60] bg-white translate-x-full transition-transform duration-300 md:hidden overflow-y-auto" id="nav-drawer">
+<div class="p-8">
+<div class="flex justify-between items-center mb-10">
+<span class="text-2xl font-bold text-green-800 font-h2">Menu</span>
+<button onclick="document.getElementById('nav-drawer').classList.add('translate-x-full')">
+<span class="material-symbols-outlined text-slate-800">close</span>
+</button>
+</div>
+<nav class="flex flex-col gap-6 text-lg font-medium">
+<a class="text-green-700" href="home.html">Home</a>
+<a class="text-slate-600" href="about_us.html">About Us</a>
+<a class="text-slate-600" href="services.html">Services</a>
+<a class="text-slate-600" href="products.html">Products</a>
+<a class="text-slate-600" href="blog.html">Blog</a>
+<a class="text-slate-600" href="faqs.html">FAQ</a>
+<a class="text-slate-600" href="contact_us.html">Contact</a>
+</nav>
+</div>
+</div>
+<!-- Hero Section -->
+<section class="relative h-[751px] flex items-center overflow-hidden bg-on-surface">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-60" data-alt="aerial drone view of a vast high-tech circular irrigation system in a lush green agricultural field at dawn" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_UR6pxc8F3MAVTGjYqdFZAe_Mm4wZE3kScLfAptaeTeawPp_mq-qKJa4alOgrVZ1hE4_O0mudgX9orgTm5mOawlOrPhr1MOiIh2gr5dCDOTb6Nagi84vzU07G26PFaVyOXWMvVDabQAJJXaVwj53uonHvWdZIFQaH567rKYfJyrzJfNqkWBo0jFgw14-nVV5pGwUYkmUOxIg5HcFH839GoVEV5kyUSHtfLqlPymEjiAlzKJtmTlxqwHdifFzNJ7LIEMjUOKmFmbja"/>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-8 w-full">
+<div class="max-w-3xl">
+<span class="inline-block px-4 py-1 bg-primary text-white font-label-caps mb-6 rounded-full">PRIME AGRISOL (PAS)</span>
+<h1 class="font-h1 text-h1 text-white mb-6 leading-tight">
+                    Expert Agriculture, Irrigation &amp; <span class="text-primary-fixed">Landscaping Solutions.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-surface-dim mb-10 max-w-2xl">
+                    Reliable Drip Irrigation Solutions Across Pakistan. Delivering innovative, cost-effective, and eco-friendly systems to keep your land thriving.
+                </p>
+<div class="flex flex-wrap gap-4">
+<a href="#services" class="bg-primary hover:bg-primary-container text-white px-8 py-4 rounded-lg font-bold transition-all transform hover:-translate-y-1 shadow-lg shadow-primary/20 block text-center">
+                        Explore Our Services
+                    </a>
+<a href="contact_us.html" class="border-2 border-white/30 hover:border-white text-white px-8 py-4 rounded-lg font-bold backdrop-blur-sm transition-all block text-center">
+                        Request a Quote
+                    </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Introduction Section -->
+<section class="py-20 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div class="space-y-6">
+<span class="text-primary font-subheading text-subheading uppercase tracking-widest">Efficiency through Innovation</span>
+<h2 class="font-h2 text-h2 text-on-surface">Smart Solutions for Local Growth</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        PRIME AGRISOL (Pvt.) Ltd. provides smart irrigation, landscape architecture, and solar solutions across Pakistan. We specialize in practical, cost-effective systems designed for local conditions.
+                    </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                        From design and installation to maintenance, we deliver innovative, cost-effective, and eco-friendly solutions that keep your land and projects thriving in Pakistan's diverse climate.
+                    </p>
+<div class="pt-4 flex gap-8">
+<div>
+<div class="text-3xl font-bold text-primary">500+</div>
+<div class="text-sm font-label-caps text-slate-500">Projects Completed</div>
+</div>
+<div class="w-px h-12 bg-slate-200"></div>
+<div>
+<div class="text-3xl font-bold text-primary">15+</div>
+<div class="text-sm font-label-caps text-slate-500">Years Experience</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -top-4 -left-4 w-24 h-24 bg-primary/10 rounded-full blur-2xl"></div>
+<img class="rounded-2xl shadow-2xl relative z-10" data-alt="close-up of a high-precision drip irrigation nozzle watering a small plant sprout in dark rich soil" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA56cuNYMcTOoTKnSvfRDEaD67qPfo3lCWAzMihpA9tbOgniSlY765DEKykK0veE4KAZ17dibuclDxBJ263VZjoxA4aTOXiXShz4tyKvy0jyIau-qVg7Pz3Jd3_20tIxMiYkwgxdysYtEut-xrzaHUG81uPAqZml50zxFJJiNRDLKSeOEtGEMZAJkmfVpqxw462kYxVBjkz8NJ7ZoFw9W1yHqeXBtVV24ytl5oLoxmmYvO9eS149egLqyOLs6z-Rfjn0SZXfRCXB_bF"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-section-padding" id="services">
+<div class="container-max mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="font-h2 text-h2 mb-4">Our Professional Services</h2>
+<p class="max-w-2xl mx-auto text-on-surface-variant">We offer turnkey solutions for the most demanding agricultural and landscaping projects across the region.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<div class="bg-white border border-slate-100 rounded-xl overflow-hidden hover:-translate-y-2 transition-transform shadow-[0_4px_20px_rgba(46,125,50,0.05)] flex flex-col group">
+<img class="h-48 w-full object-cover" data-alt="Mechanical installation of a large scale sprinkler irrigation system in an open farm field" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCnhdyqxJoDo4W9VJPIlQkEVPHgAOPKiqvEkz9-EFPrl0-4XRfe5JHjjVaf_YpwxoScs3TrmQMm0tktuICIGFpjR9nvMNAjPXIZECT-C_E3BGgffz6NhQ_GUuA7C7V-t41ubfCw3UF25bZ0uaRjAR4gasj2iyWvTMnXMu2QLM-rFlWTI-q_9z-VlgAKmbpg2Y7Xi2cNd3ru0Uv6KkoeVYrDyWvJQC4GDhakx2yHAWI7tSZK4iRRASR73eOSEhRyWmoWNiyUTNqHjAT"/>
+<div class="p-6 flex-grow">
+<h3 class="font-subheading text-lg mb-2 group-hover:text-primary transition-colors">Irrigation Design &amp; Installation</h3>
+<p class="text-sm text-on-surface-variant mb-4">Precision drip and sprinkler systems tailored to crop specific water requirements.</p>
+</div>
+<div class="px-6 pb-6">
+<a class="text-primary font-bold text-sm flex items-center gap-1 group-hover:gap-2 transition-all" href="irrigation_services.html">READ MORE <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+</div>
+<div class="bg-white border border-slate-100 rounded-xl overflow-hidden hover:-translate-y-2 transition-transform shadow-[0_4px_20px_rgba(46,125,50,0.05)] flex flex-col group">
+<img class="h-48 w-full object-cover" data-alt="Modern landscape design featuring clean architectural lines, lush green lawn, and ornamental plants" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUmvPf3iKGekz-n4jov0854j0IB9D_7VUQ2Pj-fQlmNOvoPMIzBFchC8O3SmBVkorHvSPoj43izsYgjIOdg4l18ghnWuaoB56bqeaBZrfk57Lu-4j_6swNisaCyUSuPPpGpQ4-BepGpbmCPk02c8COqZdgrZ_vxAHOIXahdVXKW5iQasCERmndC_nSxqQ0RnE889P068EZXfCeNJT7QMXiP6-5ABGxvT08YGWVBPCx57olXW7ehxqCv0YXuWRubhbqAIkX33N4qms3"/>
+<div class="p-6 flex-grow">
+<h3 class="font-subheading text-lg mb-2 group-hover:text-primary transition-colors">Landscape Design &amp; Installation</h3>
+<p class="text-sm text-on-surface-variant mb-4">Aesthetic and functional landscape architecture for commercial and residential estates.</p>
+</div>
+<div class="px-6 pb-6">
+<a class="text-primary font-bold text-sm flex items-center gap-1 group-hover:gap-2 transition-all" href="landscape_services.html">READ MORE <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+</div>
+<div class="bg-white border border-slate-100 rounded-xl overflow-hidden hover:-translate-y-2 transition-transform shadow-[0_4px_20px_rgba(46,125,50,0.05)] flex flex-col group">
+<img class="h-48 w-full object-cover" data-alt="Array of blue solar panels installed in a rural setting with mountains in the background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-4q4ZthUygazxYK3ecMfds6HSSD6RnW6kXGt3u3ZDpWQy4kBa52-7gsaQaRwrpW8VctI1ALSqB6Q8tIMX8aaCx2z09VSecWB3RDnfqPPlQVODlWoS_tZwi18VvQuUUwqLs1rFrWRRxxfrSl8eZEALh76z1eCF-ng6-SI2SdfEW1cozTmirGSNWBGkkKMOIgdeO-gLQLutxYCULC62_yiJIadSBO7kNUhyztVGv9jo2-H8eBTq7djpzYhWsCf9REOucHSZDMgFUd3g"/>
+<div class="p-6 flex-grow">
+<h3 class="font-subheading text-lg mb-2 group-hover:text-primary transition-colors">Smart Solar Solutions</h3>
+<p class="text-sm text-on-surface-variant mb-4">Energy efficient solar pumping systems and power solutions for off-grid operations.</p>
+</div>
+<div class="px-6 pb-6">
+<a class="text-primary font-bold text-sm flex items-center gap-1 group-hover:gap-2 transition-all" href="solar_services.html">READ MORE <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+</div>
+<div class="bg-white border border-slate-100 rounded-xl overflow-hidden hover:-translate-y-2 transition-transform shadow-[0_4px_20px_rgba(46,125,50,0.05)] flex flex-col group">
+<img class="h-48 w-full object-cover" data-alt="Two engineers reviewing technical blueprints on a tablet in a field environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwCLE2C5StgF50oa6YImkxcfAIiyAlxb8m8FvljOhzE2cr8DGrSTvOPPmo_CEMQTF379ftidCC1rdFtaLGcNGAqzvQt4bQd_jcVzW4_fSscNYmS57efoMszJPIpYGuNYrSyVhorR_0JZ5DtXvdhPj8Y68Ol-1LH37FM6OIJuWUWMFEu3wEI-ZzM6izSbkw8PXZkCKxsWD06hosGtm1a0BW0wq_fKBxTEvj0bVkZoVYfUJKdZKXDLotIJVMQ_Py_pFHhnnuXnpGZxMp"/>
+<div class="p-6 flex-grow">
+<h3 class="font-subheading text-lg mb-2 group-hover:text-primary transition-colors">Design, Consultancy &amp; Support</h3>
+<p class="text-sm text-on-surface-variant mb-4">End-to-end technical consultancy and maintenance for peak system performance.</p>
+</div>
+<div class="px-6 pb-6">
+<a class="text-primary font-bold text-sm flex items-center gap-1 group-hover:gap-2 transition-all" href="design_consultancy_services.html">READ MORE <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid Featured Work -->
+<section class="py-section-padding bg-surface-container-highest">
+<div class="max-w-7xl mx-auto px-8">
+<h2 class="font-h2 text-h2 text-center mb-16">Precision Engineering in Action</h2>
+<div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-4 h-[600px]">
+<div class="md:col-span-2 md:row-span-2 relative rounded-2xl overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="wide shot of a modern sustainable farm landscape with perfectly aligned crop rows and solar panels in the background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUdk0MZE8Gtdz1_tPfGAJmZcm6320hhGaN7fRnN6SBQjl1dN-M6ZQrcJlimSR14bQdBPFJ_eMDLKWiFERpLWw1E7DaneD5aNNcAqyvjkSxISbmpZrKom2ruDT_FjQKiANl_1_Y9P4sJkekbow2Qp9MYVjKI2oSHiwb5Rqj7I4O1hyoFs1ZeNs5Q5gcBzgLqjUmsiOaEuB5nPe91yRHT2sPVsjokoHGw2TavqKa3pfwFOzuodzdxQZUU7d50Lwb_2JG-7q1drI3uDgP"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 to-transparent flex items-end p-8">
+<div>
+<h4 class="text-white text-xl font-bold">Sustainable Mega-Farm</h4>
+<p class="text-white/70 text-sm">Full Smart Irrigation Integration</p>
+</div>
+</div>
+</div>
+<div class="relative rounded-2xl overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="top view of a commercial solar panel array installed on a grassy field" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCm5lEpH-M8JiLTVht5lYUCCn0FlZsBMqG_-NKxpvJckoEA1kkYBUJLFzgbKTHwAObeN-4CK8JULcx2uvzA_mP7zf6CxAwXIEpvh8EXOfF1186xBInnO3npiTf2rCHmQd-CRAx4jWX29OVTxVRDYi-6hxQ1oPR2X53GW6x_7ACTOtZtbe_CQ7wG-Bk2E1vF9NeotGWtxI9HyKm9u9eJlKJ6xdheQeSDB38ZSgyuwkn9uwpnBlps8mMFHJ0Jv_Lv90GRHgh5_siC2rCf"/>
+</div>
+<div class="relative rounded-2xl overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="luxury residential garden with modern stone pathways and automated sprinkler system active" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBOgfgtihrFlxihNdBA45S2IlCCimQ5KIGSYfl-mse_oIZgPghc4ubMKsuc7XprmHkZATXfeSUEUqmDh5co5JYGh6Kgs07kOQj3PTckdycntv4MtnWOOCVWqBDTzmVAMgZtrK4KViEsEm4WKKLGcR9yV5AFs-mLAusjGrg7GfdOqJYG2lQzG0z0qj4xznmB5jVK18cJQ3fe9-NXoDxRpqwss-5vQb4D_4WIV6F5gHIKrL61Ms1BQtuksT_WEpCvqH-xeHFyJUb8tvG"/>
+</div>
+<div class="md:col-span-2 relative rounded-2xl overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="close-up of agricultural crops with a blurred landscape background at sunset" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlOcrJ2y1BIBmfH1E4YGCfusspob2X6tq-y3at-GcwmugHod5yhIinTzpq7SJ-PGiI6PSGS9H7o4iqHTsyhztJpYR8BSnuYoO7-2SgwAZzqljfwgY3ukQBlKbyeEmlbB3vbdwXVnF8o42O6IANshsZx-UQk16blIs_nwjLGi5Kn-Q2zWnMnOEJVsH_FDxTJPafih1U7MmUQNVXc01nvTUz1r7am7mElMm5KRbxQRG4-1VbJ7WlVjiURwKNDtKwfVKK9kPQydEkuHJ5"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent flex items-end p-6">
+<span class="text-white font-bold">View All Projects</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Clients Trust Us -->
+<section class="py-section-padding bg-on-surface text-white">
+<div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-h2 text-h2 mb-4">Why Clients Trust Us</h2>
+<div class="w-16 h-1 bg-primary mx-auto"></div>
+</div>
+<div class="grid grid-cols-2 lg:grid-cols-6 gap-8">
+<div class="text-center">
+<div class="mb-4 text-primary-fixed"><span class="material-symbols-outlined text-4xl">groups</span></div>
+<p class="font-semibold text-sm">Experienced Team</p>
+</div>
+<div class="text-center">
+<div class="mb-4 text-primary-fixed"><span class="material-symbols-outlined text-4xl">support_agent</span></div>
+<p class="font-semibold text-sm">Reliable Support</p>
+</div>
+<div class="text-center">
+<div class="mb-4 text-primary-fixed"><span class="material-symbols-outlined text-4xl">target</span></div>
+<p class="font-semibold text-sm">Precision</p>
+</div>
+<div class="text-center">
+<div class="mb-4 text-primary-fixed"><span class="material-symbols-outlined text-4xl">eco</span></div>
+<p class="font-semibold text-sm">Sustainability</p>
+</div>
+<div class="text-center">
+<div class="mb-4 text-primary-fixed"><span class="material-symbols-outlined text-4xl">person_pin</span></div>
+<p class="font-semibold text-sm">Client-Focused</p>
+</div>
+<div class="text-center">
+<div class="mb-4 text-primary-fixed"><span class="material-symbols-outlined text-4xl">verified</span></div>
+<p class="font-semibold text-sm">End-to-End</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Call to Action -->
+<section class="py-20 bg-primary overflow-hidden relative">
+<div class="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full -mr-32 -mt-32"></div>
+<div class="absolute bottom-0 left-0 w-96 h-96 bg-white/5 rounded-full -ml-48 -mb-48"></div>
+<div class="max-w-7xl mx-auto px-8 relative z-10 text-center">
+<h2 class="font-h2 text-h2 text-white mb-8">Need Irrigation, Landscape, or Solar Solutions?</h2>
+<p class="text-white/80 text-body-lg mb-12 max-w-2xl mx-auto">
+                Get expert advice and precision systems tailored for your specific land requirements. Start your project today.
+            </p>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="bg-white text-primary px-10 py-4 rounded-lg font-bold shadow-2xl hover:bg-slate-50 transition-all transform hover:scale-105" href="contact_us.html">
+                    Get a Quick Quote
+                </a>
+<a class="bg-[#25D366] text-white px-10 py-4 rounded-lg font-bold shadow-2xl hover:brightness-110 transition-all flex items-center gap-3" href="https://wa.me/923075685174">
+<span class="material-symbols-outlined" data-icon="chat">chat</span> Chat on WhatsApp
+                </a>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-950 w-full border-t border-slate-200 dark:border-slate-800">
+<div class="max-w-7xl mx-auto px-8 py-12 grid grid-cols-1 md:grid-cols-4 gap-8 font-['Work_Sans'] text-sm leading-relaxed">
+<div class="col-span-1 md:col-span-1">
+<span class="text-xl font-bold text-green-800 dark:text-green-400 mb-4 block">Prime Agrisol</span>
+<p class="text-slate-500 dark:text-slate-400 mb-6">
+                    Professional irrigation, landscape, and solar energy systems across Pakistan. Engineering a sustainable future for agriculture.
+                </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-slate-200 flex items-center justify-center text-slate-400 hover:text-primary hover:border-primary transition-all" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="public">public</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-slate-200 flex items-center justify-center text-slate-400 hover:text-primary hover:border-primary transition-all" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="share">share</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-on-surface mb-6">Quick Links</h4>
+<ul class="space-y-4 text-slate-500 dark:text-slate-400">
+<li><a class="hover:text-green-600 underline-offset-4 hover:underline" href="#">Home</a></li>
+<li><a class="hover:text-green-600 underline-offset-4 hover:underline" href="#">About Us</a></li>
+<li><a class="hover:text-green-600 underline-offset-4 hover:underline" href="#">Services</a></li>
+<li><a class="hover:text-green-600 underline-offset-4 hover:underline" href="#">Products</a></li>
+<li><a class="hover:text-green-600 underline-offset-4 hover:underline" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-on-surface mb-6">Contact Us</h4>
+<ul class="space-y-4 text-slate-500 dark:text-slate-400">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+                        Green Town, Lahore Pakistan
+                    </li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="call">call</span>
+                        +923075685174
+                    </li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="mail">mail</span>
+                        info@primeagrisol.pk
+                    </li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-on-surface mb-6">Newsletter</h4>
+<p class="text-slate-500 mb-4">Stay updated with our latest agricultural innovations.</p>
+<div class="relative">
+<input class="w-full bg-white border-slate-200 rounded-lg py-3 px-4 focus:ring-2 focus:ring-primary focus:border-transparent outline-none text-sm" placeholder="Your email" type="email"/>
+<button class="absolute right-2 top-2 bg-primary text-white p-1.5 rounded flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="send">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="border-t border-slate-200 py-8 px-8 text-center text-slate-500">
+<p>© 2024 Prime Agrisol. Precision Irrigation &amp; Resource Management.</p>
+</div>
+</footer>
+</body>
+</html>
